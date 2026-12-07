@@ -10,9 +10,10 @@
       },
       "properties": {
         "id": "poi-1",
-        "name": "Beispiel-POI",
-        "radius1": null,
-        "radius2": null
+        "name": "Beispiel-Krankenhaus",
+        "type": "Krankenhaus",
+        "radius1": 50,
+        "radius2": 200
       }
     }
   ]

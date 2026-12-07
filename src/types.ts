@@ -5,7 +5,7 @@ export interface PoiProperties {
   name: string
   radius1?: number | null
   radius2?: number | null
-  // Optional für spätere Erweiterung: Kategorie, Farbe, Icon etc.
+  type?: string
   category?: string
   color?: string
   [key: string]: unknown

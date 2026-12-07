@@ -4,6 +4,55 @@ import L from 'leaflet'
 import { buffer } from '@turf/buffer'
 import type { PoiCollection, PoiFeature } from '../types'
 
+const markerAssets = import.meta.glob<string>(
+  '../assets/markers/*.png',
+  {
+    eager: true,
+    import: 'default',
+    query: '?url',
+  },
+)
+
+const warnedMissingMarkerTypes = new Set<string>()
+
+function normalizeMarkerType(type: string): string {
+  return type
+    .trim()
+    .toLocaleLowerCase('de-DE')
+    .replace(/ä/g, 'ae')
+    .replace(/ö/g, 'oe')
+    .replace(/ü/g, 'ue')
+    .replace(/ß/g, 'ss')
+    .replace(/\s+/g, '_')
+    .replace(/[^a-z0-9_-]/g, '')
+}
+
+function getPoiIcon(feature: PoiFeature): L.Icon | undefined {
+  // „type“ ist das neue Feld; „category“ bleibt als Rückwärtskompatibilität erhalten.
+  const type = feature.properties.type ?? feature.properties.category
+  if (!type) return undefined
+
+  const assetPath = `../assets/markers/marker_${normalizeMarkerType(type)}.png`
+  const iconUrl = markerAssets[assetPath]
+
+  if (!iconUrl) {
+    if (!warnedMissingMarkerTypes.has(type)) {
+      console.warn(
+        `Kein Markerbild für den POI-Typ „${type}“ gefunden. Erwartet wird: ${assetPath}`,
+      )
+      warnedMissingMarkerTypes.add(type)
+    }
+    return undefined
+  }
+
+  return L.icon({
+    iconUrl,
+    iconSize: [32, 40],
+    iconAnchor: [16, 40],
+    popupAnchor: [0, -40],
+  })
+}
+
 const props = defineProps<{
   data: PoiCollection
   showPoints: boolean
@@ -69,7 +118,16 @@ function draw() {
   for (const feature of props.data.features as PoiFeature[]) {
     if (feature.geometry.type === 'Point' && props.showPoints) {
       const [lng, lat] = feature.geometry.coordinates
-      const marker = L.marker([lat, lng], { title: feature.properties.name })
+      const markerOptions: L.MarkerOptions = {
+        title: feature.properties.name,
+      }
+
+      const icon = getPoiIcon(feature)
+      if (icon) {
+        markerOptions.icon = icon
+      }
+
+      const marker = L.marker([lat, lng], markerOptions)
       marker.on('click', () => emit('select', feature))
       marker.addTo(rendered)
     } else if ((feature.geometry.type === 'Polygon' || feature.geometry.type === 'MultiPolygon') && props.showPolygons) {
