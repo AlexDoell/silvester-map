@@ -7,12 +7,57 @@
       "id": "poi-1",
       "geometry": {
         "type": "Point",
-        "coordinates": [9.7628434, 54.6391242]
+        "coordinates": [9.744209, 54.639931]
       },
       "properties": {
         "id": "poi-1",
         "name": "Reeddach-Haus",
         "type": "Reeddach-Haus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [9.747009, 54.640069]
+      },
+      "properties": {
+        "id": "poi-2",
+        "name": "Reeddach-Haus",
+        "type": "Reeddach-Haus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-flaeche-1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [9.7964771,54.6349436],
+            [9.7973538,54.6352204],
+            [9.7988842,54.6352573],
+            [9.7997211,54.6352804],
+            [9.8002232,54.6337718],
+            [9.7990595,54.6334305],
+            [9.7986929,54.6335596],
+            [9.7981828,54.6334812],
+            [9.7980473,54.6337211],
+            [9.7970031,54.633615],
+            [9.7967162,54.6344039],
+            [9.7966126,54.6346807],
+            [9.7964771,54.6349436]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "poi-f1",
+        "name": "Biogas Anlage",
         "radius1": 50,
         "radius2": 200
       }
