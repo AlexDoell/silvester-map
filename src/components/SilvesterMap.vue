@@ -38,8 +38,8 @@ function handleSelection(feature: PoiFeature | null) {
     <aside v-if="selected" class="poi-card" aria-live="polite">
       <h2>{{ selected.properties.name }}</h2>
       <p v-if="selected.properties.category">Kategorie: {{ selected.properties.category }}</p>
-      <p v-if="selected.properties.radius1">Radius 1: {{ selected.properties.radius1 }} m</p>
-      <p v-if="selected.properties.radius2">Radius 2: {{ selected.properties.radius2 }} m</p>
+      <p class="radius1" v-if="selected.properties.radius1">Verbot von allen pyrotechnischen Gegenständen: {{ selected.properties.radius1 }} m</p>
+      <p class="radius2" v-if="selected.properties.radius2">Verbot von Raketen: {{ selected.properties.radius2 }} m</p>
     </aside>
   </section>
 </template>

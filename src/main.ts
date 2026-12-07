@@ -11,9 +11,11 @@ const styles = [
     .map-canvas { position: absolute; inset: 0; }
     .map-controls { position: absolute; z-index: 1000; top: 12px; right: 12px; padding: 10px 12px; background: rgba(255,255,255,.96); border-radius: 4px; box-shadow: 0 1px 5px rgba(0,0,0,.35); font-size: 14px; }
     .map-controls label { display: flex; gap: 8px; align-items: center; margin: 4px 0; cursor: pointer; }
-    .poi-card { position: absolute; z-index: 1000; left: 12px; bottom: 24px; max-width: min(340px, calc(100% - 24px)); padding: 12px 14px; background: rgba(255,255,255,.97); border-radius: 4px; box-shadow: 0 1px 5px rgba(0,0,0,.35); font: 14px/1.4 Arial, sans-serif; }
+    .poi-card { position: absolute; z-index: 1000; left: 12px; bottom: 24px; max-width: min(380px, calc(100% - 24px)); padding: 12px 14px; background: rgba(255,255,255,.97); border-radius: 4px; box-shadow: 0 1px 5px rgba(0,0,0,.35); font: 14px/1.4 Arial, sans-serif; }
     .poi-card h2 { margin: 0 0 5px; font-size: 16px; }
-    .poi-card p { margin: 3px 0; }
+    .poi-card p { margin: 3px 0; padding-left: 5px}
+    .poi-card p.radius1 {border-left: 5px solid #e31a1c;}
+    .poi-card p.radius2 {border-left: 5px solid #ff7f00;}
     .leaflet-container { width: 100%; height: 100%; background: #e8e8e8; }
   `,
 ]

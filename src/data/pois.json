@@ -1,5 +1,6 @@
 {
   "type": "FeatureCollection",
+  "comment": "Possible types: Reeddach-Haus, Krankenhaus, Kindergarten",
   "features": [
     {
       "type": "Feature",
@@ -10,8 +11,8 @@
       },
       "properties": {
         "id": "poi-1",
-        "name": "Beispiel-Krankenhaus",
-        "type": "Krankenhaus",
+        "name": "Reeddach-Haus",
+        "type": "Reeddach-Haus",
         "radius1": 50,
         "radius2": 200
       }
