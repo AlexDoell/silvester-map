@@ -48,7 +48,7 @@ function getPoiIcon(feature: PoiFeature): L.Icon | undefined {
   return L.icon({
     iconUrl,
     iconSize: [40, 40],
-    iconAnchor: [20, 40],
+    iconAnchor: [20, 30],
     popupAnchor: [0, -40],
   })
 }
