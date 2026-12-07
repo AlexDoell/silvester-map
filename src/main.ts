@@ -5,9 +5,9 @@ import SilvesterMap from './components/SilvesterMap.vue'
 const styles = [
   leafletCss,
   `
-    :host { display: block; width: 100%; }
+    :host { display: block; width: 100%; height: 100%; }
     * { box-sizing: border-box; }
-    .map-shell { position: relative; width: 100%; height: 75vh; min-height: 420px; background: #e8e8e8; font-family: Arial, sans-serif; }
+    .map-shell { position: relative; width: 100%; height: 100vh; min-height: 420px; background: #e8e8e8; font-family: Arial, sans-serif; }
     .map-canvas { position: absolute; inset: 0; }
     .map-controls { position: absolute; z-index: 1000; top: 12px; right: 12px; padding: 10px 12px; background: rgba(255,255,255,.96); border-radius: 4px; box-shadow: 0 1px 5px rgba(0,0,0,.35); font-size: 14px; }
     .map-controls label { display: flex; gap: 8px; align-items: center; margin: 4px 0; cursor: pointer; }
