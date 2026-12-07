@@ -1,0 +1,14 @@
+{
+  "type": "Feature",
+  "id": "poi-1",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [9.7628434, 54.6391242]
+  },
+  "properties": {
+    "id": "poi-1",
+    "name": "Beispiel-POI",
+    "radius1": 50,
+    "radius2": 200
+  }
+}
