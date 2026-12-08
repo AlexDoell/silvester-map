@@ -132,7 +132,7 @@
       "type": "Feature",
       "id": "poi-22-marker",
       "geometry": {"type": "Point", "coordinates": [9.798629, 54.634521]},
-      "properties": {"id": "poi-22", "name": "Pleistruper Str. 2, Süderbrarup", "type": "Biogasanlage", "category": "Biogasanlage", "street": "Pleistruper Str. 2", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+      "properties": {"id": "poi-22", "name": "Pleistruper Str. 2, Süderbrarup", "type": "Biogasanlage", "category": "Biogasanlage", "street": "Pleistruper Str. 2", "city": "Süderbrarup", "radius1": null, "radius2": null}
     },
     {
       "type": "Feature",

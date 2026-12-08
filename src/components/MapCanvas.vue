@@ -92,29 +92,63 @@ function draw() {
 
   // Zuerst Radien/Puffer zeichnen, damit Marker und Polygonflächen darüber liegen.
   if (props.showRadii) {
-    for (const feature of props.data.features as PoiFeature[]) {
-      const radii = getRadii(feature)
-      if (feature.geometry.type === 'Point' && props.showPoints) {
-        const [lng, lat] = feature.geometry.coordinates
-        radii.forEach((radius, index) => addPointRadius(feature, lat, lng, radius, index))
-      } else if ((feature.geometry.type === 'Polygon' || feature.geometry.type === 'MultiPolygon') && props.showPolygons) {
-        radii.forEach((radius, index) => {
-          try {
-            const buffered = buffer(feature as never, radius, { units: 'meters' })
-            if (buffered) {
-              const colors = ['#e31a1c', '#ff7f00']
-              L.geoJSON(buffered as never, {
-                style: { color: colors[index] ?? '#e31a1c', weight: 2, fillColor: colors[index] ?? '#e31a1c', fillOpacity: 0.12 },
-                interactive: false,
-              }).addTo(rendered)
-            }
-          } catch (error) {
-            console.error(`Puffer konnte für „${feature.properties.name}“ nicht berechnet werden.`, error)
+  // POI-IDs sammeln, für die ein Polygon existiert.
+  const polygonPoiIds = new Set(
+    props.data.features
+      .filter(
+        (feature) =>
+          feature.geometry.type === 'Polygon' ||
+          feature.geometry.type === 'MultiPolygon',
+      )
+      .map((feature) => String(feature.properties.id ?? feature.id)),
+  )
+
+  for (const feature of props.data.features as PoiFeature[]) {
+    const radii = getRadii(feature)
+
+    if (feature.geometry.type === 'Point' && props.showPoints) {
+      const poiId = String(feature.properties.id ?? feature.id)
+
+      // Gehört der Marker zu einem POI mit Polygon, keinen Punkt-Radius zeichnen.
+      if (polygonPoiIds.has(poiId)) continue
+
+      const [lng, lat] = feature.geometry.coordinates
+      radii.forEach((radius, index) =>
+        addPointRadius(feature, lat, lng, radius, index),
+      )
+    } else if (
+      (feature.geometry.type === 'Polygon' ||
+        feature.geometry.type === 'MultiPolygon') &&
+      props.showPolygons
+    ) {
+      radii.forEach((radius, index) => {
+        try {
+          const buffered = buffer(feature as never, radius, {
+            units: 'meters',
+          })
+
+          if (buffered) {
+            const colors = ['#e31a1c', '#ff7f00']
+            L.geoJSON(buffered as never, {
+              style: {
+                color: colors[index] ?? '#e31a1c',
+                weight: 2,
+                fillColor: colors[index] ?? '#e31a1c',
+                fillOpacity: 0.12,
+              },
+              interactive: false,
+            }).addTo(rendered)
           }
-        })
-      }
+        } catch (error) {
+          console.error(
+            `Puffer konnte für „${feature.properties.name}“ nicht berechnet werden.`,
+            error,
+          )
+        }
+      })
     }
   }
+}
 
   for (const feature of props.data.features as PoiFeature[]) {
     if (feature.geometry.type === 'Point' && props.showPoints) {
