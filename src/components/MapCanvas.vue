@@ -65,6 +65,7 @@ const element = ref<HTMLDivElement | null>(null)
 let map: L.Map | undefined
 let rendered = L.featureGroup()
 let fittedInitially = false
+let userLocationLayer = L.layerGroup()
 
 const osmAttribution = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
 
@@ -151,6 +152,68 @@ function draw() {
   }
 }
 
+async function locateUser(): Promise<void> {
+  if (!navigator.geolocation) {
+    throw new Error('Dieser Browser unterstützt keine Standortermittlung.')
+  }
+
+  if (!map) {
+    throw new Error('Die Karte ist noch nicht bereit.')
+  }
+
+  const position = await new Promise<GeolocationPosition>((resolve, reject) => {
+    navigator.geolocation.getCurrentPosition(
+      resolve,
+      (error) => {
+        switch (error.code) {
+          case error.PERMISSION_DENIED:
+            reject(new Error('Der Zugriff auf den Standort wurde nicht erlaubt.'))
+            break
+          case error.POSITION_UNAVAILABLE:
+            reject(new Error('Der aktuelle Standort ist derzeit nicht verfügbar.'))
+            break
+          case error.TIMEOUT:
+            reject(new Error('Die Standortermittlung hat zu lange gedauert.'))
+            break
+          default:
+            reject(new Error('Der Standort konnte nicht ermittelt werden.'))
+        }
+      },
+      {
+        enableHighAccuracy: true,
+        timeout: 15000,
+        maximumAge: 0,
+      },
+    )
+  })
+
+  if (!map) {
+    throw new Error('Die Karte ist nicht mehr verfügbar.')
+  }
+
+  const { latitude, longitude } = position.coords
+
+  userLocationLayer.clearLayers()
+
+  L.circleMarker([latitude, longitude], {
+    radius: 9,
+    color: '#ffffff',
+    weight: 3,
+    fillColor: '#1677ff',
+    fillOpacity: 1,
+  })
+    .bindPopup('Ihr Standort')
+    .addTo(userLocationLayer)
+
+  map.flyTo(
+    [latitude, longitude],
+    Math.max(map.getZoom(), 16),
+    { animate: true, duration: 1 },
+  )
+}
+
+defineExpose({ locateUser })
+
 onMounted(() => {
   if (!element.value) return
   map = L.map(element.value, { zoomControl: true }).setView([51.1657, 10.4515], 6)
@@ -160,6 +223,7 @@ onMounted(() => {
   }).addTo(map)
   rendered.addTo(map)
   draw()
+  userLocationLayer.addTo(map)
   requestAnimationFrame(() => map?.invalidateSize())
 })
 

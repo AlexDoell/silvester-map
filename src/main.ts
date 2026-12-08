@@ -17,6 +17,9 @@ const styles = [
     .poi-card p.radius1 {border-left: 5px solid #e31a1c;}
     .poi-card p.radius2 {border-left: 5px solid #ff7f00;}
     .leaflet-container { width: 100%; height: 100%; background: #e8e8e8; }
+    .locate-button {width: 100%;margin-top: 10px;padding: 8px 10px;border: 1px solid #aaa;border-radius: 4px;background: #fff;cursor: pointer;font: inherit;}
+    .locate-button:disabled {cursor: wait;opacity: 0.65;}
+    .location-status {max-width: 240px;margin: 8px 0 0;font-size: 12px;line-height: 1.4;}
   `,
 ]
 

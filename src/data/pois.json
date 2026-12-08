@@ -1,66 +1,161 @@
 {
   "type": "FeatureCollection",
-  "comment": "Possible types: Reeddach-Haus, Krankenhaus, Kindergarten",
+  "comment": "Possible types: Reeddachhaus, Krankenhaus, Kindergarten, Tankstelle",
   "features": [
     {
       "type": "Feature",
       "id": "poi-1",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [9.744209, 54.639931]
-      },
-      "properties": {
-        "id": "poi-1",
-        "name": "Reeddach-Haus",
-        "type": "Reeddach-Haus",
-        "radius1": 50,
-        "radius2": 200
-      }
+      "geometry": {"type": "Point", "coordinates": [9.777652, 54.635789]},
+      "properties": {"id": "poi-1", "name": "Kappelner Straße 2-7, Süderbrarup", "type": "Tankstelle", "category": "Tankstelle", "street": "Kappelner Straße 2-7", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
     },
     {
       "type": "Feature",
       "id": "poi-2",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [9.747009, 54.640069]
-      },
-      "properties": {
-        "id": "poi-2",
-        "name": "Reeddach-Haus",
-        "type": "Reeddach-Haus",
-        "radius1": 50,
-        "radius2": 200
-      }
+      "geometry": {"type": "Point", "coordinates": [9.761247, 54.639385]},
+      "properties": {"id": "poi-2", "name": "team Allee 3, Süderbrarup", "type": "Tankstelle", "category": "Tankstelle", "street": "team Allee 3", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
     },
     {
       "type": "Feature",
-      "id": "poi-flaeche-1",
+      "id": "poi-3",
+      "geometry": {"type": "Point", "coordinates": [9.705268, 54.671248]},
+      "properties": {"id": "poi-3", "name": "Hauptstraße 66, Mohrkirch", "type": "Schule", "category": "Schule", "street": "Hauptstraße 66", "city": "Mohrkirch", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-4",
+      "geometry": {"type": "Point", "coordinates": [9.726884, 54.68131]},
+      "properties": {"id": "poi-4", "name": "Schulstraße 8, Mohrkirch", "type": "Schule", "category": "Schule", "street": "Schulstraße 8", "city": "Mohrkirch", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-5",
+      "geometry": {"type": "Point", "coordinates": [9.772953, 54.669735]},
+      "properties": {"id": "poi-5", "name": "Dorfstraße 16, Saustrup", "type": "Schule", "category": "Schule", "street": "Dorfstraße 16", "city": "Saustrup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-6",
+      "geometry": {"type": "Point", "coordinates": [9.768226, 54.655962]},
+      "properties": {"id": "poi-6", "name": "Knüttelallee 1, Norderbrarup", "type": "Schule", "category": "Schule", "street": "Knüttelallee 1", "city": "Norderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-7",
+      "geometry": {"type": "Point", "coordinates": [9.820816, 54.672302]},
+      "properties": {"id": "poi-7", "name": "Wiedüppel 2, Scheggerott", "type": "Schule", "category": "Schule", "street": "Wiedüppel 2", "city": "Scheggerott", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-8",
+      "geometry": {"type": "Point", "coordinates": [9.818583, 54.613262]},
+      "properties": {"id": "poi-8", "name": "Schulstraße 9, Boren", "type": "Schule", "category": "Schule", "street": "Schulstraße 9", "city": "Boren", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-9",
+      "geometry": {"type": "Point", "coordinates": [9.750207, 54.60046]},
+      "properties": {"id": "poi-9", "name": "Süderbraruper Straße 10, Steinfeld", "type": "Schule", "category": "Schule", "street": "Süderbraruper Straße 10", "city": "Steinfeld", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-10",
+      "geometry": {"type": "Point", "coordinates": [9.765929, 54.639062]},
+      "properties": {"id": "poi-10", "name": "Raiffeisenstraße 25, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Raiffeisenstraße 25", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-11",
+      "geometry": {"type": "Point", "coordinates": [9.782613, 54.638452]},
+      "properties": {"id": "poi-11", "name": "Kappelner Straße 27b, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Kappelner Straße 27b", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-12",
+      "geometry": {"type": "Point", "coordinates": [9.785982, 54.639254]},
+      "properties": {"id": "poi-12", "name": "Kappelner Straße 47b, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Kappelner Straße 47b", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-13",
+      "geometry": {"type": "Point", "coordinates": [9.783082, 54.636109]},
+      "properties": {"id": "poi-13", "name": "Holmer Straße 3, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Holmer Straße 3", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-14",
+      "geometry": {"type": "Point", "coordinates": [9.780721, 54.636087]},
+      "properties": {"id": "poi-14", "name": "Holmer Straße 2, Süderbraurp", "type": "Schule", "category": "Schule", "street": "Holmer Straße 2", "city": "Süderbraurp", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-15",
+      "geometry": {"type": "Point", "coordinates": [9.788077, 54.632689]},
+      "properties": {"id": "poi-15", "name": "Mühlenstraße 34, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Mühlenstraße 34", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-16",
+      "geometry": {"type": "Point", "coordinates": [9.792001, 54.631124]},
+      "properties": {"id": "poi-16", "name": "Schatzmoor 8, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Schatzmoor 8", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-17",
+      "geometry": {"type": "Point", "coordinates": [9.743622, 54.59994]},
+      "properties": {"id": "poi-17", "name": "Dorfstraße 9, Steinfeld", "type": "Krankenhaus", "category": "Krankenhaus", "street": "Dorfstraße 9", "city": "Steinfeld", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-18",
+      "geometry": {"type": "Point", "coordinates": [9.76743, 54.636983]},
+      "properties": {"id": "poi-18", "name": "Raiffeisenstraße 4, Süderbrarup", "type": "Krankenhaus", "category": "Krankenhaus", "street": "Raiffeisenstraße 4", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-19",
+      "geometry": {"type": "Point", "coordinates": [9.77121, 54.634339]},
+      "properties": {"id": "poi-19", "name": "Lornsenstraße 3, Süderbrarup", "type": "Krankenhaus", "category": "Krankenhaus", "street": "Lornsenstraße 3", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-20",
+      "geometry": {"type": "Point", "coordinates": [9.771269, 54.633848]},
+      "properties": {"id": "poi-20", "name": "Lornsenstraße 6-10, Süderbrarup", "type": "Krankenhaus", "category": "Krankenhaus", "street": "Lornsenstraße 6-10", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-21",
+      "geometry": {"type": "Point", "coordinates": [9.779931, 54.631675]},
+      "properties": {"id": "poi-21", "name": "Holmer Straße 21, Süderbrarup", "type": "Krankenhaus", "category": "Krankenhaus", "street": "Holmer Straße 21", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-22-marker",
+      "geometry": {"type": "Point", "coordinates": [9.798629, 54.634521]},
+      "properties": {"id": "poi-22", "name": "Pleistruper Str. 2, Süderbrarup", "type": "Biogasanlage", "category": "Biogasanlage", "street": "Pleistruper Str. 2", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
+    },
+    {
+      "type": "Feature",
+      "id": "poi-22-polygon",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [
-          [
-            [9.7964771,54.6349436],
-            [9.7973538,54.6352204],
-            [9.7988842,54.6352573],
-            [9.7997211,54.6352804],
-            [9.8002232,54.6337718],
-            [9.7990595,54.6334305],
-            [9.7986929,54.6335596],
-            [9.7981828,54.6334812],
-            [9.7980473,54.6337211],
-            [9.7970031,54.633615],
-            [9.7967162,54.6344039],
-            [9.7966126,54.6346807],
-            [9.7964771,54.6349436]
-          ]
-        ]
+        "coordinates": [[
+          [9.796498, 54.6348998],
+          [9.7972147, 54.6351717],
+          [9.7988842, 54.6352573],
+          [9.799986, 54.6352916],
+          [9.8004001, 54.6334294],
+          [9.7990595, 54.6334305],
+          [9.7985207, 54.6334294],
+          [9.7979792, 54.6334479],
+          [9.7978677, 54.6336184],
+          [9.7970554, 54.633517],
+          [9.7967162, 54.6344039],
+          [9.7966126, 54.6346807],
+          [9.796498, 54.6348998]
+        ]]
       },
-      "properties": {
-        "id": "poi-f1",
-        "name": "Biogas Anlage",
-        "radius1": 50,
-        "radius2": 200
-      }
+      "properties": {"id": "poi-22", "name": "Pleistruper Str. 2, Süderbrarup", "type": "Biogasanlage", "category": "Biogasanlage", "street": "Pleistruper Str. 2", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
     }
   ]
 }
