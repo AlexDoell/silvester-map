@@ -1,161 +1,2683 @@
 {
-  "type": "FeatureCollection",
-  "comment": "Possible types: Reeddachhaus, Krankenhaus, Kindergarten, Tankstelle",
-  "features": [
-    {
-      "type": "Feature",
-      "id": "poi-1",
-      "geometry": {"type": "Point", "coordinates": [9.777652, 54.635789]},
-      "properties": {"id": "poi-1", "name": "Kappelner Straße 2-7, Süderbrarup", "type": "Tankstelle", "category": "Tankstelle", "street": "Kappelner Straße 2-7", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-2",
-      "geometry": {"type": "Point", "coordinates": [9.761247, 54.639385]},
-      "properties": {"id": "poi-2", "name": "team Allee 3, Süderbrarup", "type": "Tankstelle", "category": "Tankstelle", "street": "team Allee 3", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-3",
-      "geometry": {"type": "Point", "coordinates": [9.705268, 54.671248]},
-      "properties": {"id": "poi-3", "name": "Hauptstraße 66, Mohrkirch", "type": "Schule", "category": "Schule", "street": "Hauptstraße 66", "city": "Mohrkirch", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-4",
-      "geometry": {"type": "Point", "coordinates": [9.726884, 54.68131]},
-      "properties": {"id": "poi-4", "name": "Schulstraße 8, Mohrkirch", "type": "Schule", "category": "Schule", "street": "Schulstraße 8", "city": "Mohrkirch", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-5",
-      "geometry": {"type": "Point", "coordinates": [9.772953, 54.669735]},
-      "properties": {"id": "poi-5", "name": "Dorfstraße 16, Saustrup", "type": "Schule", "category": "Schule", "street": "Dorfstraße 16", "city": "Saustrup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-6",
-      "geometry": {"type": "Point", "coordinates": [9.768226, 54.655962]},
-      "properties": {"id": "poi-6", "name": "Knüttelallee 1, Norderbrarup", "type": "Schule", "category": "Schule", "street": "Knüttelallee 1", "city": "Norderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-7",
-      "geometry": {"type": "Point", "coordinates": [9.820816, 54.672302]},
-      "properties": {"id": "poi-7", "name": "Wiedüppel 2, Scheggerott", "type": "Schule", "category": "Schule", "street": "Wiedüppel 2", "city": "Scheggerott", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-8",
-      "geometry": {"type": "Point", "coordinates": [9.818583, 54.613262]},
-      "properties": {"id": "poi-8", "name": "Schulstraße 9, Boren", "type": "Schule", "category": "Schule", "street": "Schulstraße 9", "city": "Boren", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-9",
-      "geometry": {"type": "Point", "coordinates": [9.750207, 54.60046]},
-      "properties": {"id": "poi-9", "name": "Süderbraruper Straße 10, Steinfeld", "type": "Schule", "category": "Schule", "street": "Süderbraruper Straße 10", "city": "Steinfeld", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-10",
-      "geometry": {"type": "Point", "coordinates": [9.765929, 54.639062]},
-      "properties": {"id": "poi-10", "name": "Raiffeisenstraße 25, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Raiffeisenstraße 25", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-11",
-      "geometry": {"type": "Point", "coordinates": [9.782613, 54.638452]},
-      "properties": {"id": "poi-11", "name": "Kappelner Straße 27b, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Kappelner Straße 27b", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-12",
-      "geometry": {"type": "Point", "coordinates": [9.785982, 54.639254]},
-      "properties": {"id": "poi-12", "name": "Kappelner Straße 47b, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Kappelner Straße 47b", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-13",
-      "geometry": {"type": "Point", "coordinates": [9.783082, 54.636109]},
-      "properties": {"id": "poi-13", "name": "Holmer Straße 3, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Holmer Straße 3", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-14",
-      "geometry": {"type": "Point", "coordinates": [9.780721, 54.636087]},
-      "properties": {"id": "poi-14", "name": "Holmer Straße 2, Süderbraurp", "type": "Schule", "category": "Schule", "street": "Holmer Straße 2", "city": "Süderbraurp", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-15",
-      "geometry": {"type": "Point", "coordinates": [9.788077, 54.632689]},
-      "properties": {"id": "poi-15", "name": "Mühlenstraße 34, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Mühlenstraße 34", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-16",
-      "geometry": {"type": "Point", "coordinates": [9.792001, 54.631124]},
-      "properties": {"id": "poi-16", "name": "Schatzmoor 8, Süderbrarup", "type": "Schule", "category": "Schule", "street": "Schatzmoor 8", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-17",
-      "geometry": {"type": "Point", "coordinates": [9.743622, 54.59994]},
-      "properties": {"id": "poi-17", "name": "Dorfstraße 9, Steinfeld", "type": "Krankenhaus", "category": "Krankenhaus", "street": "Dorfstraße 9", "city": "Steinfeld", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-18",
-      "geometry": {"type": "Point", "coordinates": [9.76743, 54.636983]},
-      "properties": {"id": "poi-18", "name": "Raiffeisenstraße 4, Süderbrarup", "type": "Krankenhaus", "category": "Krankenhaus", "street": "Raiffeisenstraße 4", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-19",
-      "geometry": {"type": "Point", "coordinates": [9.77121, 54.634339]},
-      "properties": {"id": "poi-19", "name": "Lornsenstraße 3, Süderbrarup", "type": "Krankenhaus", "category": "Krankenhaus", "street": "Lornsenstraße 3", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-20",
-      "geometry": {"type": "Point", "coordinates": [9.771269, 54.633848]},
-      "properties": {"id": "poi-20", "name": "Lornsenstraße 6-10, Süderbrarup", "type": "Krankenhaus", "category": "Krankenhaus", "street": "Lornsenstraße 6-10", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-21",
-      "geometry": {"type": "Point", "coordinates": [9.779931, 54.631675]},
-      "properties": {"id": "poi-21", "name": "Holmer Straße 21, Süderbrarup", "type": "Krankenhaus", "category": "Krankenhaus", "street": "Holmer Straße 21", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-22-marker",
-      "geometry": {"type": "Point", "coordinates": [9.798629, 54.634521]},
-      "properties": {"id": "poi-22", "name": "Pleistruper Str. 2, Süderbrarup", "type": "Biogasanlage", "category": "Biogasanlage", "street": "Pleistruper Str. 2", "city": "Süderbrarup", "radius1": null, "radius2": null}
-    },
-    {
-      "type": "Feature",
-      "id": "poi-22-polygon",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[
-          [9.796498, 54.6348998],
-          [9.7972147, 54.6351717],
-          [9.7988842, 54.6352573],
-          [9.799986, 54.6352916],
-          [9.8004001, 54.6334294],
-          [9.7990595, 54.6334305],
-          [9.7985207, 54.6334294],
-          [9.7979792, 54.6334479],
-          [9.7978677, 54.6336184],
-          [9.7970554, 54.633517],
-          [9.7967162, 54.6344039],
-          [9.7966126, 54.6346807],
-          [9.796498, 54.6348998]
-        ]]
-      },
-      "properties": {"id": "poi-22", "name": "Pleistruper Str. 2, Süderbrarup", "type": "Biogasanlage", "category": "Biogasanlage", "street": "Pleistruper Str. 2", "city": "Süderbrarup", "radius1": 50, "radius2": 200}
-    }
-  ]
+    "type": "FeatureCollection",
+    "comment": "Possible types: Reetdachhaus, Krankenhaus, Kindergarten, Tankstelle",
+    "features": [
+        {
+            "type": "Feature",
+            "id": "poi-1-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.798629,
+                    54.634521
+                ]
+            },
+            "properties": {
+                "id": "poi-1",
+                "name": "Pleistruper Straße 4, Süderbrarup",
+                "type": "Biogasanlage",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-1-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.7964947,
+                            54.6349678
+                        ],
+                        [
+                            9.797272,
+                            54.6352137
+                        ],
+                        [
+                            9.799697,
+                            54.6352497
+                        ],
+                        [
+                            9.7998525,
+                            54.634326
+                        ],
+                        [
+                            9.7967538,
+                            54.6338701
+                        ],
+                        [
+                            9.7964947,
+                            54.6349678
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-1",
+                "name": "Pleistruper Straße 4, Süderbrarup",
+                "type": "Biogasanlage",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-2",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7444311,
+                    54.6400312
+                ]
+            },
+            "properties": {
+                "id": "poi-2",
+                "name": "Groß Brebel 5, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-3",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.776309,
+                    54.6349993
+                ]
+            },
+            "properties": {
+                "id": "poi-3",
+                "name": "Teichstraße 12, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-4",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.776973,
+                    54.6347953
+                ]
+            },
+            "properties": {
+                "id": "poi-4",
+                "name": "Teichstraße 16, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-5",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7787183,
+                    54.6354737
+                ]
+            },
+            "properties": {
+                "id": "poi-5",
+                "name": "Kappelner Straße 10, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-6",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7768475,
+                    54.6387769
+                ]
+            },
+            "properties": {
+                "id": "poi-6",
+                "name": "Bismarckstraße 35, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-7",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.768211,
+                    54.6459459
+                ]
+            },
+            "properties": {
+                "id": "poi-7",
+                "name": "Bahnhofstraße 59, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-8",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7624768,
+                    54.6456476
+                ]
+            },
+            "properties": {
+                "id": "poi-8",
+                "name": "Heidbergweg 27, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-9",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.760225,
+                    54.643952
+                ]
+            },
+            "properties": {
+                "id": "poi-9",
+                "name": "Heidbergweg 31, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-10",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7664159,
+                    54.6424281
+                ]
+            },
+            "properties": {
+                "id": "poi-10",
+                "name": "Heuländer Straße 21, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-11",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7734747,
+                    54.634446
+                ]
+            },
+            "properties": {
+                "id": "poi-11",
+                "name": "Große Straße 12, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-12",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7444687,
+                    54.6404593
+                ]
+            },
+            "properties": {
+                "id": "poi-12",
+                "name": "Groß Brebel 4, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-13",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7419125,
+                    54.6398798
+                ]
+            },
+            "properties": {
+                "id": "poi-13",
+                "name": "Groß Brebel 17, Süderbrarup",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-14",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7999471,
+                    54.5884411
+                ]
+            },
+            "properties": {
+                "id": "poi-14",
+                "name": "Lindauhof 4, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-15",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.8195078,
+                    54.6134446
+                ]
+            },
+            "properties": {
+                "id": "poi-15",
+                "name": "Schulstraße 8, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-16",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.8151617,
+                    54.6156498
+                ]
+            },
+            "properties": {
+                "id": "poi-16",
+                "name": "Schmeedstraat 5, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-17",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.81846,
+                    54.6165351
+                ]
+            },
+            "properties": {
+                "id": "poi-17",
+                "name": "Schmeedstraat 18, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-18",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.8198529,
+                    54.6147606
+                ]
+            },
+            "properties": {
+                "id": "poi-18",
+                "name": "Schulstraße 7, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-19",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.8353194,
+                    54.6118376
+                ]
+            },
+            "properties": {
+                "id": "poi-19",
+                "name": "Akeby 3, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-20",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.8400644,
+                    54.6059495
+                ]
+            },
+            "properties": {
+                "id": "poi-20",
+                "name": "Ketelsby 17, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-21",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.8398092,
+                    54.6058501
+                ]
+            },
+            "properties": {
+                "id": "poi-21",
+                "name": "Ketelsby 18, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-22",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.8287415,
+                    54.5958538
+                ]
+            },
+            "properties": {
+                "id": "poi-22",
+                "name": "Schleistraße 28, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-23",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.8259574,
+                    54.594256
+                ]
+            },
+            "properties": {
+                "id": "poi-23",
+                "name": "Am Noor 6, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-24",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.803005,
+                    54.592613
+                ]	
+
+            },
+            "properties": {
+                "id": "poi-24",
+                "name": "Mühlenholz 24, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-25",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.8003982,
+                    54.5942584
+                ]
+            },
+            "properties": {
+                "id": "poi-25",
+                "name": "Dorfstraße 7, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-26",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.799871,
+                    54.5941975
+                ]
+            },
+            "properties": {
+                "id": "poi-26",
+                "name": "Dorfstraße 6, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-27",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7983767,
+                    54.5954136
+                ]
+            },
+            "properties": {
+                "id": "poi-27",
+                "name": "An der Au 7, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-28",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7955477,
+                    54.5939085
+                ]
+            },
+            "properties": {
+                "id": "poi-28",
+                "name": "Mühlenholz 8, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-29",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7936568,
+                    54.5945078
+                ]
+            },
+            "properties": {
+                "id": "poi-29",
+                "name": "Mühlenholz 1, Boren",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-30",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7715724,
+                    54.6180097
+                ]
+            },
+            "properties": {
+                "id": "poi-30",
+                "name": "Kuhholz 6, Nottfeld",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-31",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7717665,
+                    54.6180678
+                ]
+            },
+            "properties": {
+                "id": "poi-31",
+                "name": "Kuhholz 8, Nottfeld",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-32-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7667778,
+                    54.617044
+                ]
+            },
+            "properties": {
+                "id": "poi-32",
+                "name": "Niefeld 3, Nottfeld",
+                "type": "Reetdachhaus",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-32-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.7675899,
+                            54.6167444
+                        ],
+                        [
+                            9.7677389,
+                            54.6168086
+                        ],
+                        [
+                            9.7678325,
+                            54.6167524
+                        ],
+                        [
+                            9.7680716,
+                            54.6168829
+                        ],
+                        [
+                            9.7682518,
+                            54.6167725
+                        ],
+                        [
+                            9.7679538,
+                            54.6166501
+                        ],
+                        [
+                            9.7681894,
+                            54.6164976
+                        ],
+                        [
+                            9.7679676,
+                            54.6164274
+                        ],
+                        [
+                            9.7679676,
+                            54.6164294
+                        ],
+                        [
+                            9.7675899,
+                            54.6167444
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-32",
+                "name": "Niefeld 3, Nottfeld",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-33",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7617908,
+                    54.613284
+                ]
+            },
+            "properties": {
+                "id": "poi-33",
+                "name": "Niefeld 4, Nottfeld",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-34",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.7574962,
+                            54.619416
+                        ],
+                        [
+                            9.7576569,
+                            54.6194445
+                        ],
+                        [
+                            9.7577372,
+                            54.6191519
+                        ],
+                        [
+                            9.7578046,
+                            54.6188773
+                        ],
+                        [
+                            9.7572552,
+                            54.6188083
+                        ],
+                        [
+                            9.7572266,
+                            54.6189073
+                        ],
+                        [
+                            9.7573355,
+                            54.6190214
+                        ],
+                        [
+                            9.7574962,
+                            54.619206
+                        ],
+                        [
+                            9.7574988,
+                            54.619206
+                        ],
+                        [
+                            9.7574962,
+                            54.619416
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-34",
+                "name": "Baumhof 1, Nottfeld",
+                "type": "Landwirtschaft",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-35",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.7577567,
+                    54.6224447
+                ]
+            },
+            "properties": {
+                "id": "poi-35",
+                "name": "Breau 1, Nottfeld",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-36-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.775945,
+                    54.611116
+                ]
+            },
+            "properties": {
+                "id": "poi-36",
+                "name": "Dicke Dämmung 1, Nottfeld",
+                "type": "Landwirtschaft",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-36-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.7761499,
+                            54.6113783
+                        ],
+                        [
+                            9.7765779,
+                            54.6114464
+                        ],
+                        [
+                            9.7766661,
+                            54.6113158
+                        ],
+                        [
+                            9.7767902,
+                            54.6112893
+                        ],
+                        [
+                            9.7768915,
+                            54.6111001
+                        ],
+                        [
+                            9.776653,
+                            54.611068
+                        ],
+                        [
+                            9.7764995,
+                            54.6112647
+                        ],
+                        [
+                            9.7762512,
+                            54.6112174
+                        ],
+                        [
+                            9.7762577,
+                            54.6112174
+                        ],
+                        [
+                            9.7761499,
+                            54.6113783
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-36",
+                "name": "Dicke Dämmung 1, Nottfeld",
+                "type": "Landwirtschaft",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-37-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.76135,
+                    54.613865
+                ]
+            },
+            "properties": {
+                "id": "poi-37",
+                "name": "Niefeld 2, Nottfeld",
+                "type": "Landwirtschaft",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-37-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.760686,
+                            54.6140134
+                        ],
+                        [
+                            9.7606894,
+                            54.6138687
+                        ],
+                        [
+                            9.7610865,
+                            54.6138766
+                        ],
+                        [
+                            9.761066,
+                            54.6140213
+                        ],
+                        [
+                            9.7618465,
+                            54.6139975
+                        ],
+                        [
+                            9.7618534,
+                            54.6141739
+                        ],
+                        [
+                            9.7611961,
+                            54.6141739
+                        ],
+                        [
+                            9.7611687,
+                            54.6140213
+                        ],
+                        [
+                            9.7611721,
+                            54.6140213
+                        ],
+                        [
+                            9.760686,
+                            54.6140134
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-37",
+                "name": "Niefeld 2, Nottfeld",
+                "type": "Landwirtschaft",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-38",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.683302,
+                    54.670817
+                ]
+            },
+            "properties": {
+                "id": "poi-38",
+                "name": "Appelberg 4, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-39",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.673021,
+                    54.672565
+                ]
+            },
+            "properties": {
+                "id": "poi-39",
+                "name": "Appelberg 10, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-40",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.687996,
+                    54.6751
+                ]
+            },
+            "properties": {
+                "id": "poi-40",
+                "name": "Appelberger Straße 6, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-41",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.708473,
+                    54.671278
+                ]
+            },
+            "properties": {
+                "id": "poi-41",
+                "name": "Babbestraße 5, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-42",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.71211,
+                    54.670673
+                ]
+            },
+            "properties": {
+                "id": "poi-42",
+                "name": "Babbestraße 17, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-43",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.712424,
+                    54.670436
+                ]
+            },
+            "properties": {
+                "id": "poi-43",
+                "name": "Babbestraße 19, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-44",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.712357,
+                    54.669972
+                ]
+            },
+            "properties": {
+                "id": "poi-44",
+                "name": "Babbestraße 21, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-45",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.713455,
+                    54.666212
+                ]
+            },
+            "properties": {
+                "id": "poi-45",
+                "name": "Babbestraße 20, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-46",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.729993,
+                    54.680339
+                ]
+            },
+            "properties": {
+                "id": "poi-46",
+                "name": "Brombeerstraße 9, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-47",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.741034,
+                    54.683151
+                ]
+            },
+            "properties": {
+                "id": "poi-47",
+                "name": "Brombeerstraße 22, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-48",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.68746,
+                    54.684645
+                ]
+            },
+            "properties": {
+                "id": "poi-48",
+                "name": "Baustrup 5, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-49",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.686931,
+                    54.688282
+                ]
+            },
+            "properties": {
+                "id": "poi-49",
+                "name": "Eslingswatt 13, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-50",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.727279,
+                    54.666445
+                ]
+            },
+            "properties": {
+                "id": "poi-50",
+                "name": "Flarupstraße 3, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-51",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.729267,
+                    54.666479
+                ]
+            },
+            "properties": {
+                "id": "poi-51",
+                "name": "Flarupstraße 5, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-52",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.720747,
+                    54.665587
+                ]
+            },
+            "properties": {
+                "id": "poi-52",
+                "name": "Flarupstraße 6, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-53",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.725292,
+                    54.666311
+                ]
+            },
+            "properties": {
+                "id": "poi-53",
+                "name": "Flarupstraße 8, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-54",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.727012,
+                    54.666068
+                ]
+            },
+            "properties": {
+                "id": "poi-54",
+                "name": "Flarupstraße 10, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-55",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.718774,
+                    54.675967
+                ]
+            },
+            "properties": {
+                "id": "poi-55",
+                "name": "Haupstraße 17, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-56",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.704679,
+                    54.670609
+                ]
+            },
+            "properties": {
+                "id": "poi-56",
+                "name": "Haupstraße 72, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-57-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.704657,
+                    54.669767
+                ]
+            },
+            "properties": {
+                "id": "poi-57",
+                "name": "Hauptstraße 75, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-57-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.7044967,
+                            54.6700831
+                        ],
+                        [
+                            9.7041911,
+                            54.6699245
+                        ],
+                        [
+                            9.704431,
+                            54.6698568
+                        ],
+                        [
+                            9.7041397,
+                            54.6696537
+                        ],
+                        [
+                            9.7042654,
+                            54.669576
+                        ],
+                        [
+                            9.7053021,
+                            54.6693663
+                        ],
+                        [
+                            9.7057448,
+                            54.6699345
+                        ],
+                        [
+                            9.7051764,
+                            54.67006
+                        ],
+                        [
+                            9.7050136,
+                            54.6699146
+                        ],
+                        [
+                            9.7047309,
+                            54.6700121
+                        ],
+                        [
+                            9.7045567,
+                            54.6701095
+                        ],
+                        [
+                            9.7044967,
+                            54.6700831
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-57",
+                "name": "Hauptstraße 75, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-58-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.672766,
+                    54.676249
+                ]
+            },
+            "properties": {
+                "id": "poi-58",
+                "name": "Kiesperdiek 1, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-58-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.6725578,
+                            54.6761491
+                        ],
+                        [
+                            9.673,
+                            54.6761554
+                        ],
+                        [
+                            9.6729838,
+                            54.6764453
+                        ],
+                        [
+                            9.672556,
+                            54.6764308
+                        ],
+                        [
+                            9.6725578,
+                            54.6761491
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-58",
+                "name": "Kiesperdiek 1, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-59",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.669339,
+                    54.675703
+                ]
+            },
+            "properties": {
+                "id": "poi-59",
+                "name": "Kiesperdiek 2, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-60-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.667148,
+                    54.676051
+                ]
+            },
+            "properties": {
+                "id": "poi-60",
+                "name": "Kiesperdiek 3, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-60-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.6725578,
+                            54.6761491
+                        ],
+                        [
+                            9.673,
+                            54.6761554
+                        ],
+                        [
+                            9.6729838,
+                            54.6764453
+                        ],
+                        [
+                            9.672556,
+                            54.6764308
+                        ],
+                        [
+                            9.6725578,
+                            54.6761491
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-60",
+                "name": "Kiesperdiek 3, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-61-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.686336,
+                    54.679447
+                ]
+            },
+            "properties": {
+                "id": "poi-61",
+                "name": "Krämersteen 19, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-61-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.6861986,
+                            54.6796715
+                        ],
+                        [
+                            9.6866198,
+                            54.6796382
+                        ],
+                        [
+                            9.6865982,
+                            54.6795456
+                        ],
+                        [
+                            9.6866559,
+                            54.6793462
+                        ],
+                        [
+                            9.6864222,
+                            54.6793112
+                        ],
+                        [
+                            9.6862202,
+                            54.6793245
+                        ],
+                        [
+                            9.686262,
+                            54.6795106
+                        ],
+                        [
+                            9.6861625,
+                            54.6795197
+                        ],
+                        [
+                            9.6861986,
+                            54.6796715
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-61",
+                "name": "Krämersteen 19, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-62",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.694361,
+                    54.675529
+                ]
+            },
+            "properties": {
+                "id": "poi-62",
+                "name": "Krämersteen 8, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-63-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.687292,
+                    54.680334
+                ]
+            },
+            "properties": {
+                "id": "poi-63",
+                "name": "Krämersteen 20, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-63-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.6874982,
+                            54.6804764
+                        ],
+                        [
+                            9.6874549,
+                            54.6802403
+                        ],
+                        [
+                            9.6869023,
+                            54.6802587
+                        ],
+                        [
+                            9.6869052,
+                            54.6804997
+                        ],
+                        [
+                            9.6874982,
+                            54.6804764
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-63",
+                "name": "Krämersteen 20, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-64",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.681264,
+                    54.674181
+                ]
+            },
+            "properties": {
+                "id": "poi-64",
+                "name": "Niekoppel 1, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-65",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.726276,
+                    54.682579
+                ]
+            },
+            "properties": {
+                "id": "poi-65",
+                "name": "Schmiedestraße 1, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-66",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.729,
+                    54.683425
+                ]
+            },
+            "properties": {
+                "id": "poi-66",
+                "name": "Schmiedestraße 3, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-67",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.689726,
+                    54.66576
+                ]
+            },
+            "properties": {
+                "id": "poi-67",
+                "name": "Schrixdorfstraße 14, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-68",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.6815,
+                    54.67907
+                ]
+            },
+            "properties": {
+                "id": "poi-68",
+                "name": "Schweden 1, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-69-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.735157,
+                    54.672779
+                ]
+            },
+            "properties": {
+                "id": "poi-69",
+                "name": "Westerstraße 9, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-69-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.7344247,
+                            54.6725828
+                        ],
+                        [
+                            9.7344429,
+                            54.6729798
+                        ],
+                        [
+                            9.7355531,
+                            54.6732431
+                        ],
+                        [
+                            9.7371936,
+                            54.6729156
+                        ],
+                        [
+                            9.7369398,
+                            54.6724373
+                        ],
+                        [
+                            9.7352178,
+                            54.6725815
+                        ],
+                        [
+                            9.7344247,
+                            54.6725828
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-69",
+                "name": "Westerstraße 9, Mohrkirch",
+                "type": "Reetdachhaus",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-70-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.682348,
+                    54.682931
+                ]
+            },
+            "properties": {
+                "id": "poi-70",
+                "name": "Norwegen 1, Mohrkirch",
+                "type": "Pferdestall",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-70-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.6816514,
+                            54.6831436
+                        ],
+                        [
+                            9.6829446,
+                            54.6831753
+                        ],
+                        [
+                            9.6830971,
+                            54.6823202
+                        ],
+                        [
+                            9.6823468,
+                            54.6823272
+                        ],
+                        [
+                            9.6823346,
+                            54.6827116
+                        ],
+                        [
+                            9.6817185,
+                            54.6827204
+                        ],
+                        [
+                            9.681746,
+                            54.6822426
+                        ],
+                        [
+                            9.6814013,
+                            54.6822303
+                        ],
+                        [
+                            9.6813586,
+                            54.6828068
+                        ],
+                        [
+                            9.6816697,
+                            54.6828174
+                        ],
+                        [
+                            9.6816514,
+                            54.6831436
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-70",
+                "name": "Norwegen 1, Mohrkirch",
+                "type": "Pferdestall",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-71-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.731166,
+                    54.69313
+                ]
+            },
+            "properties": {
+                "id": "poi-71",
+                "name": "Pattburg, Mohrkirch",
+                "type": "Pferdestall",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-71-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.7317046,
+                            54.6934291
+                        ],
+                        [
+                            9.7317693,
+                            54.6930987
+                        ],
+                        [
+                            9.7314907,
+                            54.6929024
+                        ],
+                        [
+                            9.7310215,
+                            54.6928806
+                        ],
+                        [
+                            9.730964,
+                            54.6933034
+                        ],
+                        [
+                            9.7308022,
+                            54.6933055
+                        ],
+                        [
+                            9.7308112,
+                            54.693427
+                        ],
+                        [
+                            9.7317046,
+                            54.6934291
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-71",
+                "name": "Pattburg, Mohrkirch",
+                "type": "Pferdestall",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-72-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.716874,
+                    54.676064
+                ]
+            },
+            "properties": {
+                "id": "poi-72",
+                "name": "Hauptstraße 22, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-72-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.7170288,
+                            54.6761894
+                        ],
+                        [
+                            9.7161148,
+                            54.6762406
+                        ],
+                        [
+                            9.716152,
+                            54.6763761
+                        ],
+                        [
+                            9.7165147,
+                            54.6766006
+                        ],
+                        [
+                            9.716489,
+                            54.6770085
+                        ],
+                        [
+                            9.7168117,
+                            54.6770201
+                        ],
+                        [
+                            9.7168032,
+                            54.6771456
+                        ],
+                        [
+                            9.716966,
+                            54.6771489
+                        ],
+                        [
+                            9.7170431,
+                            54.6765742
+                        ],
+                        [
+                            9.7170288,
+                            54.6761894
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-72",
+                "name": "Hauptstraße 22, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-73-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.710292,
+                    54.695222
+                ]
+            },
+            "properties": {
+                "id": "poi-73",
+                "name": "Mohrkirchteich, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-73-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.709774,
+                            54.6958174
+                        ],
+                        [
+                            9.709108,
+                            54.6951412
+                        ],
+                        [
+                            9.7106345,
+                            54.6945232
+                        ],
+                        [
+                            9.7108973,
+                            54.6947042
+                        ],
+                        [
+                            9.7111457,
+                            54.6954449
+                        ],
+                        [
+                            9.7106021,
+                            54.695549
+                        ],
+                        [
+                            9.7106381,
+                            54.6956259
+                        ],
+                        [
+                            9.709774,
+                            54.6958174
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-73",
+                "name": "Mohrkirchteich, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-74-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.727597,
+                    54.689627
+                ]
+            },
+            "properties": {
+                "id": "poi-74",
+                "name": "Böel Möllmark, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-74-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.7283018,
+                            54.690042
+                        ],
+                        [
+                            9.727826,
+                            54.6900944
+                        ],
+                        [
+                            9.7276968,
+                            54.6898547
+                        ],
+                        [
+                            9.7268426,
+                            54.689873
+                        ],
+                        [
+                            9.726829,
+                            54.6896766
+                        ],
+                        [
+                            9.7272754,
+                            54.6892143
+                        ],
+                        [
+                            9.7273864,
+                            54.6892064
+                        ],
+                        [
+                            9.7275473,
+                            54.6895928
+                        ],
+                        [
+                            9.7277376,
+                            54.6895862
+                        ],
+                        [
+                            9.7282474,
+                            54.6898495
+                        ],
+                        [
+                            9.7283018,
+                            54.690042
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-74",
+                "name": "Böel Möllmark, Mohrkirch",
+                "type": "Landwirtschaft",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-75-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.719752,
+                    54.684168
+                ]
+            },
+            "properties": {
+                "id": "poi-75",
+                "name": "Mohrkirchen, Mohrkirch",
+                "type": "Pferdestall",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-75-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.7186909,
+                            54.683978
+                        ],
+                        [
+                            9.7206754,
+                            54.683951
+                        ],
+                        [
+                            9.7207477,
+                            54.6843367
+                        ],
+                        [
+                            9.719868,
+                            54.6843981
+                        ],
+                        [
+                            9.7187164,
+                            54.6843711
+                        ],
+                        [
+                            9.7186909,
+                            54.683978
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-75",
+                "name": "Mohrkirchen, Mohrkirch",
+                "type": "Pferdestall",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-76-marker",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.690379,
+                    54.674868
+                ]
+            },
+            "properties": {
+                "id": "poi-76",
+                "name": "Appelberger Straße 1, Mohrkirch",
+                "type": "Pferdestall",
+                "radius1": null,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-76-polygon",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            9.689918,
+                            54.6749272
+                        ],
+                        [
+                            9.6899374,
+                            54.6748362
+                        ],
+                        [
+                            9.6903148,
+                            54.6747425
+                        ],
+                        [
+                            9.6903487,
+                            54.6746096
+                        ],
+                        [
+                            9.6905229,
+                            54.6746264
+                        ],
+                        [
+                            9.6904769,
+                            54.6747775
+                        ],
+                        [
+                            9.6906197,
+                            54.6747887
+                        ],
+                        [
+                            9.6905907,
+                            54.6749062
+                        ],
+                        [
+                            9.6906995,
+                            54.674916
+                        ],
+                        [
+                            9.6906899,
+                            54.6750545
+                        ],
+                        [
+                            9.6904527,
+                            54.6750377
+                        ],
+                        [
+                            9.6904576,
+                            54.6749663
+                        ],
+                        [
+                            9.689918,
+                            54.6749272
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "id": "poi-76",
+                "name": "Appelberger Straße 1, Mohrkirch",
+                "type": "Pferdestall",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-77",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.777652,
+                    54.635789
+                ]
+            },
+            "properties": {
+                "id": "poi-77",
+                "name": "Kappelner Straße 2-7, Süderbrarup",
+                "type": "Tankstelle",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-78",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.761247,
+                    54.639385
+                ]
+            },
+            "properties": {
+                "id": "poi-78",
+                "name": "team Allee 3, Süderbrarup",
+                "type": "Tankstelle",
+                "radius1": 50,
+                "radius2": 200
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-79",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.705268,
+                    54.671248
+                ]
+            },
+            "properties": {
+                "id": "poi-79",
+                "name": "Hauptstraße 66, Mohrkirch",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-80",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.726884,
+                    54.68131
+                ]
+            },
+            "properties": {
+                "id": "poi-80",
+                "name": "Schulstraße 8, Mohrkirch",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-81",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.772953,
+                    54.669735
+                ]
+            },
+            "properties": {
+                "id": "poi-81",
+                "name": "Dorfstraße 16, Saustrup",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-82",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.768226,
+                    54.655962
+                ]
+            },
+            "properties": {
+                "id": "poi-82",
+                "name": "Knüttelallee 1, Norderbrarup",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-83",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.820816,
+                    54.672302
+                ]
+            },
+            "properties": {
+                "id": "poi-83",
+                "name": "Wiedüppel 2, Scheggerott",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-84",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.818583,
+                    54.613262
+                ]
+            },
+            "properties": {
+                "id": "poi-84",
+                "name": "Schulstraße 9, Boren",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-85",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.750207,
+                    54.60046
+                ]
+            },
+            "properties": {
+                "id": "poi-85",
+                "name": "Süderbraruper Straße 10, Steinfeld",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-86",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.765929,
+                    54.639062
+                ]
+            },
+            "properties": {
+                "id": "poi-86",
+                "name": "Raiffeisenstraße 25, Süderbrarup",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-87",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.782613,
+                    54.638452
+                ]
+            },
+            "properties": {
+                "id": "poi-87",
+                "name": "Kappelner Straße 27b, Süderbrarup",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-88",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.785982,
+                    54.639254
+                ]
+            },
+            "properties": {
+                "id": "poi-88",
+                "name": "Kappelner Straße 47b, Süderbrarup",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-89",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.783082,
+                    54.636109
+                ]
+            },
+            "properties": {
+                "id": "poi-89",
+                "name": "Holmer Straße 3, Süderbrarup",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-90",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.780721,
+                    54.636087
+                ]
+            },
+            "properties": {
+                "id": "poi-90",
+                "name": "Holmer Straße 2, Süderbraurp",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-91",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.788077,
+                    54.632689
+                ]
+            },
+            "properties": {
+                "id": "poi-91",
+                "name": "Mühlenstraße 34, Süderbrarup",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-92",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.792001,
+                    54.631124
+                ]
+            },
+            "properties": {
+                "id": "poi-92",
+                "name": "Schatzmoor 8, Süderbrarup",
+                "type": "Schule",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-93",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.743622,
+                    54.59994
+                ]
+            },
+            "properties": {
+                "id": "poi-93",
+                "name": "Dorfstraße 9, Steinfeld",
+                "type": "Pflegeheim",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-94",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.76743,
+                    54.636983
+                ]
+            },
+            "properties": {
+                "id": "poi-94",
+                "name": "Raiffeisenstraße 4, Süderbrarup",
+                "type": "Pflegeheim",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-95",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.77121,
+                    54.634339
+                ]
+            },
+            "properties": {
+                "id": "poi-95",
+                "name": "Lornsenstraße 3, Süderbrarup",
+                "type": "Pflegeheim",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-96",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.771269,
+                    54.633848
+                ]
+            },
+            "properties": {
+                "id": "poi-96",
+                "name": "Lornsenstraße 6-10, Süderbrarup",
+                "type": "Pflegeheim",
+                "radius1": 50,
+                "radius2": null
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "poi-97",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.779931,
+                    54.631675
+                ]
+            },
+            "properties": {
+                "id": "poi-97",
+                "name": "Holmer Straße 21, Süderbrarup",
+                "type": "Pflegeheim",
+                "radius1": 50,
+                "radius2": null
+            }
+        }
+    ]
 }
