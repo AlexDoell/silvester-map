@@ -65,7 +65,7 @@ async function handleLocateUser() {
     />
     <aside v-if="selected" class="poi-card" aria-live="polite">
       <h2>{{ selected.properties.name }}</h2>
-      <p v-if="selected.properties.category">Kategorie: {{ selected.properties.category }}</p>
+      <p v-if="selected.properties.type">Kategorie: {{ selected.properties.type }}</p>
       <p class="radius1" v-if="selected.properties.radius1">Verbot von allen pyrotechnischen Gegenständen: {{ selected.properties.radius1 }} m</p>
       <p class="radius2" v-if="selected.properties.radius2">Verbot von Raketen: {{ selected.properties.radius2 }} m</p>
     </aside>
