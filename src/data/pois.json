@@ -2450,16 +2450,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.820816,
-          54.672302
+          9.8096018,
+          54.6855108
         ]
       },
       "properties": {
         "id": "poi-84",
-        "name": "Wiedüppel 2, Scheggerott",
-        "type": "Kindergarten",
-        "radius1": null,
-        "radius2": null
+        "name": "Brarupholz 12, Scheggerott",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
       }
     },
     {
@@ -3684,8 +3684,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.705904574005627,
-          54.53745735906962
+          9.7462941,
+          54.5691185
         ]
       },
       "properties": {
@@ -4267,7 +4267,7 @@
       "properties": {
         "id": "poi-148",
         "name": "Böelulegraff 1, Böel",
-        "type": "Landwirtschaft",
+        "type": "Biogasanlage",
         "radius1": null,
         "radius2": null
       }
@@ -4329,75 +4329,25 @@
       "properties": {
         "id": "poi-148",
         "name": "Böelulegraff 1, Böel",
-        "type": "Landwirtschaft",
+        "type": "Biogasanlage",
         "radius1": 50,
         "radius2": 200
       }
     },
     {
       "type": "Feature",
-      "id": "poi-149-marker",
+      "id": "poi-149",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.69576920516393,
-          54.64767295771696
+          9.703853613247913,
+          54.61907114172705
         ]
       },
       "properties": {
         "id": "poi-149",
-        "name": "Böelulegraff 1, Böel",
-        "type": "Biogasanlage",
-        "radius1": null,
-        "radius2": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-149-polygon",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              9.6951553,
-              54.6484332
-            ],
-            [
-              9.6954823,
-              54.6484363
-            ],
-            [
-              9.6962363,
-              54.6483661
-            ],
-            [
-              9.6964367,
-              54.6478657
-            ],
-            [
-              9.6967689,
-              54.6475972
-            ],
-            [
-              9.6958725,
-              54.6475393
-            ],
-            [
-              9.6951712,
-              54.6481098
-            ],
-            [
-              9.6951553,
-              54.6484332
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "id": "poi-149",
-        "name": "Böelulegraff 1, Böel",
-        "type": "Biogasanlage",
+        "name": "Muschau 18, Loit",
+        "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
       }
@@ -4408,13 +4358,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.703853613247913,
-          54.61907114172705
+          9.70340095683065,
+          54.61939294316678
         ]
       },
       "properties": {
         "id": "poi-150",
-        "name": "Muschau 18, Loit",
+        "name": "Muschau 9, Loit",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4426,13 +4376,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.70340095683065,
-          54.61939294316678
+          9.704699656303138,
+          54.620219494185065
         ]
       },
       "properties": {
         "id": "poi-151",
-        "name": "Muschau 9, Loit",
+        "name": "Muschau 15, Loit",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4444,13 +4394,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.704699656303138,
-          54.620219494185065
+          9.740987097934832,
+          54.61419695341692
         ]
       },
       "properties": {
         "id": "poi-152",
-        "name": "Muschau 15, Loit",
+        "name": "Brebelholzer Straße 18, Steinfeld",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4462,13 +4412,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.740987097934832,
-          54.61419695341692
+          9.739799956831092,
+          54.61525680683103
         ]
       },
       "properties": {
         "id": "poi-153",
-        "name": "Brebelholzer Straße 18, Steinfeld",
+        "name": "Brebelholzer Straße 19, Steinfeld",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4480,30 +4430,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.739799956831092,
-          54.61525680683103
-        ]
-      },
-      "properties": {
-        "id": "poi-154",
-        "name": "Brebelholzer Straße 19, Steinfeld",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-155",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.740185299861519,
           54.6155156261669
         ]
       },
       "properties": {
-        "id": "poi-155",
+        "id": "poi-154",
         "name": "Brebelholzer Straße 20, Steinfeld",
         "type": "Reetdachhaus",
         "radius1": 50,
@@ -4512,7 +4444,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-156-marker",
+      "id": "poi-155-marker",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -4521,7 +4453,7 @@
         ]
       },
       "properties": {
-        "id": "poi-156",
+        "id": "poi-155",
         "name": "Trerberg 1, Steinfeld",
         "type": "Biogasanlage",
         "radius1": null,
@@ -4530,7 +4462,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-156-polygon",
+      "id": "poi-155-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4575,7 +4507,7 @@
         ]
       },
       "properties": {
-        "id": "poi-156",
+        "id": "poi-155",
         "name": "Trerberg 1, Steinfeld",
         "type": "Biogasanlage",
         "radius1": 50,
@@ -4584,7 +4516,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-157-marker",
+      "id": "poi-156-marker",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -4593,7 +4525,7 @@
         ]
       },
       "properties": {
-        "id": "poi-157",
+        "id": "poi-156",
         "name": "Ketelsby 15, Boren",
         "type": "Biogasanlage",
         "radius1": null,
@@ -4602,7 +4534,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-157-polygon",
+      "id": "poi-156-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4639,7 +4571,7 @@
         ]
       },
       "properties": {
-        "id": "poi-157",
+        "id": "poi-156",
         "name": "Ketelsby 15, Boren",
         "type": "Biogasanlage",
         "radius1": 50,
@@ -4648,7 +4580,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-158-marker",
+      "id": "poi-157-marker",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -4657,7 +4589,7 @@
         ]
       },
       "properties": {
-        "id": "poi-158",
+        "id": "poi-157",
         "name": "Wackerade 7, Steinfeld",
         "type": "Biogasanlage",
         "radius1": null,
@@ -4666,7 +4598,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-158-polygon",
+      "id": "poi-157-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4695,9 +4627,27 @@
         ]
       },
       "properties": {
-        "id": "poi-158",
+        "id": "poi-157",
         "name": "Wackerade 7, Steinfeld",
         "type": "Biogasanlage",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-158",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.749686397933147,
+          54.57937957267225
+        ]
+      },
+      "properties": {
+        "id": "poi-158",
+        "name": "Kius 10, Ulsnis",
+        "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
       }
@@ -4708,13 +4658,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.749686397933147,
-          54.57937957267225
+          9.749054417652406,
+          54.57944130745653
         ]
       },
       "properties": {
         "id": "poi-159",
-        "name": "Kius 10, Ulsnis",
+        "name": "Kius 9, Ulsnis",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4726,13 +4676,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.749054417652406,
-          54.57944130745653
+          9.753051697933333,
+          54.58075643677591
         ]
       },
       "properties": {
         "id": "poi-160",
-        "name": "Kius 9, Ulsnis",
+        "name": "Kius 16, Ulsnis",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4744,13 +4694,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.753051697933333,
-          54.58075643677591
+          9.750531997933418,
+          54.58319801994751
         ]
       },
       "properties": {
         "id": "poi-161",
-        "name": "Kius 16, Ulsnis",
+        "name": "Kius 21, Ulsnis",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4762,13 +4712,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.750531997933418,
-          54.58319801994751
+          9.75369302676922,
+          54.584077568035084
         ]
       },
       "properties": {
         "id": "poi-162",
-        "name": "Kius 21, Ulsnis",
+        "name": "Kius 27, Ulsnis",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4780,13 +4730,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.75369302676922,
-          54.584077568035084
+          9.750027269097874,
+          54.59316602084817
         ]
       },
       "properties": {
         "id": "poi-163",
-        "name": "Kius 27, Ulsnis",
+        "name": "Hasselholzstraße 28, Steinfeld",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4798,13 +4748,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.750027269097874,
-          54.59316602084817
+          9.741304655606148,
+          54.60141454308882
         ]
       },
       "properties": {
         "id": "poi-164",
-        "name": "Hasselholzstraße 28, Steinfeld",
+        "name": "Hof Lausen 1, Steinfeld",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4816,13 +4766,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.741304655606148,
-          54.60141454308882
+          9.74960619793369,
+          54.593979656745766
         ]
       },
       "properties": {
         "id": "poi-165",
-        "name": "Hof Lausen 1, Steinfeld",
+        "name": "Hasselholzstraße 24, Steinfeld",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4834,13 +4784,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.74960619793369,
-          54.593979656745766
+          9.80010941393741,
+          54.64193376408353
         ]
       },
       "properties": {
         "id": "poi-166",
-        "name": "Hasselholzstraße 24, Steinfeld",
+        "name": "Bundesstraße 1, Süderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4852,13 +4802,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.80010941393741,
-          54.64193376408353
+          9.804110797936449,
+          54.6442751561903
         ]
       },
       "properties": {
         "id": "poi-167",
-        "name": "Bundesstraße 1, Süderbrarup",
+        "name": "Dollrottholz 5, Süderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4870,13 +4820,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.804110797936449,
-          54.6442751561903
+          9.805954726772137,
+          54.645090332064704
         ]
       },
       "properties": {
         "id": "poi-168",
-        "name": "Dollrottholz 5, Süderbrarup",
+        "name": "Dollrottholz 11, Süderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4888,13 +4838,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.805954726772137,
-          54.645090332064704
+          9.80556392002626,
+          54.64741121686521
         ]
       },
       "properties": {
         "id": "poi-169",
-        "name": "Dollrottholz 11, Süderbrarup",
+        "name": "Dollrottholz 35, Süderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4906,13 +4856,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.80556392002626,
-          54.64741121686521
+          9.808206873399243,
+          54.648969592144454
         ]
       },
       "properties": {
         "id": "poi-170",
-        "name": "Dollrottholz 35, Süderbrarup",
+        "name": "Justrup 7, Wagersrott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4924,13 +4874,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.808206873399243,
-          54.648969592144454
+          9.770532446414588,
+          54.65230144765404
         ]
       },
       "properties": {
         "id": "poi-171",
-        "name": "Justrup 7, Wagersrott",
+        "name": "Ziegeleistraße 22, Norderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4942,13 +4892,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.770532446414588,
-          54.65230144765404
+          9.77183699119056,
+          54.65503879687134
         ]
       },
       "properties": {
         "id": "poi-172",
-        "name": "Ziegeleistraße 22, Norderbrarup",
+        "name": "Neuer Weg 21, Norderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4960,13 +4910,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.77183699119056,
-          54.65503879687134
+          9.770463013280445,
+          54.65559591780597
         ]
       },
       "properties": {
         "id": "poi-173",
-        "name": "Neuer Weg 21, Norderbrarup",
+        "name": "Am Pastorat 2, Norderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4978,13 +4928,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.770463013280445,
-          54.65559591780597
+          9.767604562354826,
+          54.655291469412916
         ]
       },
       "properties": {
         "id": "poi-174",
-        "name": "Am Pastorat 2, Norderbrarup",
+        "name": "Ruruper Straße 1, Norderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -4996,13 +4946,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.767604562354826,
-          54.655291469412916
+          9.73884659793612,
+          54.64058117269264
         ]
       },
       "properties": {
         "id": "poi-175",
-        "name": "Ruruper Straße 1, Norderbrarup",
+        "name": "Ruruper Straße 14, Norderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5014,13 +4964,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.73884659793612,
-          54.64058117269264
+          9.76242069793682,
+          54.65249212094738
         ]
       },
       "properties": {
         "id": "poi-176",
-        "name": "Ruruper Straße 14, Norderbrarup",
+        "name": "Ruruper Straße 36, Norderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5032,13 +4982,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.818201840265576,
-          54.66412706747997
+          9.761235293041585,
+          54.65197434959574
         ]
       },
       "properties": {
         "id": "poi-177",
-        "name": "Dorfstraße 23, Scheggerott",
+        "name": "Ruruper Straße 40, Norderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5050,13 +5000,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.76242069793682,
-          54.65249212094738
+          9.815629,
+          54.687816
         ]
       },
       "properties": {
         "id": "poi-178",
-        "name": "Ruruper Straße 36, Norderbrarup",
+        "name": "Brarupholz 15, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5068,13 +5018,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.761235293041585,
-          54.65197434959574
+          9.742753097936662,
+          54.646563868743534
         ]
       },
       "properties": {
         "id": "poi-179",
-        "name": "Ruruper Straße 40, Norderbrarup",
+        "name": "Ruruper Straße 23, Norderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5086,13 +5036,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.818250120026914,
-          54.66412706747999
+          9.815276,
+          54.6879166
         ]
       },
       "properties": {
         "id": "poi-180",
-        "name": "Dorfstraße 23, Scheggerott",
+        "name": "Brarupholz 16, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5100,18 +5050,50 @@
     },
     {
       "type": "Feature",
-      "id": "poi-181",
+      "id": "poi-181-polygon",
       "geometry": {
-        "type": "Point",
+        "type": "Polygon",
         "coordinates": [
-          9.742753097936662,
-          54.646563868743534
+          [
+            [
+              9.8139793,
+              54.684028
+            ],
+            [
+              9.8144356,
+              54.6844477
+            ],
+            [
+              9.81583,
+              54.6841914
+            ],
+            [
+              9.8156051,
+              54.6838459
+            ],
+            [
+              9.8161449,
+              54.6836268
+            ],
+            [
+              9.8157914,
+              54.6831661
+            ],
+            [
+              9.8157914,
+              54.6831661
+            ],
+            [
+              9.8139793,
+              54.684028
+            ]
+          ]
         ]
       },
       "properties": {
         "id": "poi-181",
-        "name": "Ruruper Straße 23, Norderbrarup",
-        "type": "Reetdachhaus",
+        "name": "Brarupholz 19, Scheggerott",
+        "type": "Landwirtschaft",
         "radius1": 50,
         "radius2": 200
       }
@@ -5122,13 +5104,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.82157862125087,
-          54.66920554603576
+          9.760382680145991,
+          54.65869674240565
         ]
       },
       "properties": {
         "id": "poi-182",
-        "name": "Hamm 2, Scheggerott",
+        "name": "Bünderies 3, Saustrup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5140,13 +5122,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.82090754026581,
-          54.66905935037779
+          9.80362820468445,
+          54.68255285828957
         ]
       },
       "properties": {
         "id": "poi-183",
-        "name": "Dorfstraße 6b, Scheggerott",
+        "name": "Brarupholz 2, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5158,13 +5140,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.760382680145991,
-          54.65869674240565
+          9.8083961,
+          54.6813723
         ]
       },
       "properties": {
         "id": "poi-184",
-        "name": "Bünderies 3, Saustrup",
+        "name": "Brarupholz 25, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5176,13 +5158,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.809730499789175,
-          54.679215566876884
+          9.808819955609804,
+          54.67969866418507
         ]
       },
       "properties": {
         "id": "poi-185",
-        "name": "Brarupholz 27, Scheggerott",
+        "name": "Brarupholz 26, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5194,13 +5176,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.808819955609804,
-          54.67969866418507
+          9.809730499789175,
+          54.679215566876884
         ]
       },
       "properties": {
         "id": "poi-186",
-        "name": "Brarupholz 26, Scheggerott",
+        "name": "Brarupholz 27, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5212,13 +5194,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8074181267742,
-          54.68391127270714
+          9.804978661132285,
+          54.68275359740982
         ]
       },
       "properties": {
         "id": "poi-187",
-        "name": "Brarupholz 8, Scheggerott",
+        "name": "Brarupholz 3, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5230,13 +5212,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.807655057514527,
-          54.683984992830204
+          9.7951911,
+          54.6788794
         ]
       },
       "properties": {
         "id": "poi-188",
-        "name": "Brarupholz 8a, Scheggerott",
+        "name": "Brarupholz 31, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5248,13 +5230,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.805580472177148,
-          54.68321054569055
+          9.7943914,
+          54.6760125
         ]
       },
       "properties": {
         "id": "poi-189",
-        "name": "Brarupholz 6, Scheggerott",
+        "name": "Brarupholz 35, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5266,13 +5248,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.804978661132285,
-          54.68275359740982
+          9.790861,
+          54.67632
         ]
       },
       "properties": {
         "id": "poi-190",
-        "name": "Brarupholz 3, Scheggerott",
+        "name": "Brarupholz 36, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5284,13 +5266,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.80362820468445,
-          54.68255285828957
+          9.79108601059296,
+          54.69016136916114
         ]
       },
       "properties": {
         "id": "poi-191",
-        "name": "Brarupholz 2, Scheggerott",
+        "name": "Blick 8, Rügge",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5302,13 +5284,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.797204510433504,
-          54.682363191718046
+          9.773833497938618,
+          54.690327121796294
         ]
       },
       "properties": {
         "id": "poi-192",
-        "name": "Brarupholz 48, Scheggerott",
+        "name": "Tegelbarg 3, Rügge",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5320,13 +5302,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.79108601059296,
-          54.69016136916114
+          9.771715617578858,
+          54.65775995832523
         ]
       },
       "properties": {
         "id": "poi-193",
-        "name": "Blick 8, Rügge",
+        "name": "Fischerotter Straße 2, Norderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5338,13 +5320,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.773833497938618,
-          54.690327121796294
+          9.763037515729485,
+          54.68767067027432
         ]
       },
       "properties": {
         "id": "poi-194",
-        "name": "Tegelbarg 3, Rügge",
+        "name": "Toft 4, Rügge",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5356,13 +5338,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.771715617578858,
-          54.65775995832523
+          9.763612115729474,
+          54.687881270322364
         ]
       },
       "properties": {
         "id": "poi-195",
-        "name": "Fischerotter Straße 2, Norderbrarup",
+        "name": "Toft 6, Rügge",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5374,13 +5356,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.763037515729485,
-          54.68767067027432
+          9.769004169101757,
+          54.66906986823741
         ]
       },
       "properties": {
         "id": "poi-196",
-        "name": "Toft 4, Rügge",
+        "name": "Saustrup-Lück 1, Saustrup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5392,13 +5374,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.763612115729474,
-          54.687881270322364
+          9.770915486893147,
+          54.67208456869916
         ]
       },
       "properties": {
         "id": "poi-197",
-        "name": "Toft 6, Rügge",
+        "name": "Dorfstraße 7, Saustrup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5410,13 +5392,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.769004169101757,
-          54.66906986823741
+          9.77248679793779,
+          54.672004019690654
         ]
       },
       "properties": {
         "id": "poi-198",
-        "name": "Saustrup-Lück 1, Saustrup",
+        "name": "Dorfstraße 13, Saustrup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5428,13 +5410,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.770915486893147,
-          54.67208456869916
+          9.745423382594703,
+          54.679501569834606
         ]
       },
       "properties": {
         "id": "poi-199",
-        "name": "Dorfstraße 7, Saustrup",
+        "name": "Fraulund 10, Rügge",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5446,13 +5428,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.77248679793779,
-          54.672004019690654
+          9.744990969102014,
+          54.676516456077394
         ]
       },
       "properties": {
         "id": "poi-200",
-        "name": "Dorfstraße 13, Saustrup",
+        "name": "Fraulund 13, Rügge",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5464,13 +5446,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.745423382594703,
-          54.679501569834606
+          9.7212821,
+          54.646735
         ]
       },
       "properties": {
         "id": "poi-201",
-        "name": "Fraulund 10, Rügge",
+        "name": "Lindenallee 2, Böel",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5482,13 +5464,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.744990969102014,
-          54.676516456077394
+          9.720154,
+          54.648629
         ]
       },
       "properties": {
         "id": "poi-202",
-        "name": "Fraulund 13, Rügge",
+        "name": "Lindenallee 4, Böel",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5500,13 +5482,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.7212821,
-          54.646735
+          9.7167514,
+          54.6527385
         ]
       },
       "properties": {
         "id": "poi-203",
-        "name": "Lindenallee 2, Böel",
+        "name": "Lehmberger Weg 9, Böel",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5518,13 +5500,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.720154,
-          54.648629
+          9.7124089,
+          54.6399179
         ]
       },
       "properties": {
         "id": "poi-204",
-        "name": "Lindenallee 4, Böel",
+        "name": "Billmoor 1, Böel",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5536,13 +5518,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.7167514,
-          54.6527385
+          9.7297046,
+          54.6446193
         ]
       },
       "properties": {
         "id": "poi-205",
-        "name": "Lehmberger Weg 9, Böel",
+        "name": "Mühlenstraße 16, Böel",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5554,13 +5536,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.7124089,
-          54.6399179
+          9.732482,
+          54.642656
         ]
       },
       "properties": {
         "id": "poi-206",
-        "name": "Billmoor 1, Böel",
+        "name": "Mühlenstraße 18, Böel",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5572,13 +5554,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.7297046,
-          54.6446193
+          9.733971,
+          54.653364
         ]
       },
       "properties": {
         "id": "poi-207",
-        "name": "Mühlenstraße 16, Böel",
+        "name": "Hattschau 5, Böel",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -5590,48 +5572,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.732482,
-          54.642656
-        ]
-      },
-      "properties": {
-        "id": "poi-208",
-        "name": "Mühlenstraße 18, Böel",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-209",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.733971,
-          54.653364
-        ]
-      },
-      "properties": {
-        "id": "poi-209",
-        "name": "Hattschau 5, Böel",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-210",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.7044846,
           54.663314
         ]
       },
       "properties": {
-        "id": "poi-210",
+        "id": "poi-208",
         "name": "Stoltoft 1, Böel",
         "type": "Reetdachhaus",
         "radius1": 50,
@@ -5640,7 +5586,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-211-polygon",
+      "id": "poi-209-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5693,7 +5639,7 @@
         ]
       },
       "properties": {
-        "id": "poi-211",
+        "id": "poi-209",
         "name": "Am Wendteich 17, Böel",
         "type": "Landwirtchaft",
         "radius1": 50,
@@ -5702,7 +5648,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-212-polygon",
+      "id": "poi-210-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5735,7 +5681,7 @@
         ]
       },
       "properties": {
-        "id": "poi-212",
+        "id": "poi-210",
         "name": "Toft 11, Rügge",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -5744,7 +5690,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-213-polygon",
+      "id": "poi-211-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5781,7 +5727,7 @@
         ]
       },
       "properties": {
-        "id": "poi-213",
+        "id": "poi-211",
         "name": "Fischerstieg 2, Rügge",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -5790,7 +5736,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-214-polygon",
+      "id": "poi-212-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5823,7 +5769,7 @@
         ]
       },
       "properties": {
-        "id": "poi-214",
+        "id": "poi-212",
         "name": "Tegelbarg 2, Rügge",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -5832,16 +5778,16 @@
     },
     {
       "type": "Feature",
-      "id": "poi-215",
+      "id": "poi-213",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.772853866038261,
-          54.68737095994111
+          9.772703662344384,
+          54.687045370994454
         ]
       },
       "properties": {
-        "id": "poi-215",
+        "id": "poi-213",
         "name": "Toft 23, Rügge",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -5850,7 +5796,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-216-polygon",
+      "id": "poi-214-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5891,7 +5837,7 @@
         ]
       },
       "properties": {
-        "id": "poi-216",
+        "id": "poi-214",
         "name": "Toft 8, Rügge",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -5900,7 +5846,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-217-polygon",
+      "id": "poi-215-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5933,7 +5879,7 @@
         ]
       },
       "properties": {
-        "id": "poi-217",
+        "id": "poi-215",
         "name": "Rüggesgaard 2, Rügge",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -5942,7 +5888,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-218-polygon",
+      "id": "poi-216-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5975,7 +5921,7 @@
         ]
       },
       "properties": {
-        "id": "poi-218",
+        "id": "poi-216",
         "name": "Fraulundhof 1-4, Rügge",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -5984,7 +5930,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-219-polygon",
+      "id": "poi-217-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6033,9 +5979,45 @@
         ]
       },
       "properties": {
-        "id": "poi-219",
+        "id": "poi-217",
         "name": "Fraulund 5, Rügge",
         "type": "Landwirtschaft",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-218",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.797204510433504,
+          54.682363191718046
+        ]
+      },
+      "properties": {
+        "id": "poi-218",
+        "name": "Brarupholz 48, Scheggerott",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-219",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.805580472177148,
+          54.68321054569055
+        ]
+      },
+      "properties": {
+        "id": "poi-219",
+        "name": "Brarupholz 6, Scheggerott",
+        "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
       }
@@ -6046,13 +6028,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.832643,
-          54.654814
+          9.8074181267742,
+          54.68391127270714
         ]
       },
       "properties": {
         "id": "poi-220",
-        "name": "Scheggerottstamm 1, Scheggerott",
+        "name": "Brarupholz 8, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6064,13 +6046,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8249253,
-          54.6606113
+          9.807655057514527,
+          54.683984992830204
         ]
       },
       "properties": {
         "id": "poi-221",
-        "name": "Osterberg 1, Scheggerott",
+        "name": "Brarupholz 8a, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6082,13 +6064,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8250816,
-          54.6606193
+          9.8088047,
+          54.6844106
         ]
       },
       "properties": {
         "id": "poi-222",
-        "name": "Osterberg 3, Scheggerott",
+        "name": "Brarupholz 9, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6100,13 +6082,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8156484,
-          54.6641364
+          9.81917,
+          54.6657967
         ]
       },
       "properties": {
         "id": "poi-223",
-        "name": "Dorfstraße 23, Scheggerott",
+        "name": "Dorfstraße 19, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6118,13 +6100,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.81917,
-          54.6657967
+          9.818250120026914,
+          54.66412706747999
         ]
       },
       "properties": {
         "id": "poi-224",
-        "name": "Dorfstraße 19, Scheggerott",
+        "name": "Dorfstraße 23, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6136,13 +6118,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8083961,
-          54.6813723
+          9.82090754026581,
+          54.66905935037779
         ]
       },
       "properties": {
         "id": "poi-225",
-        "name": "Brarupholz 25, Scheggerott",
+        "name": "Dorfstraße 6b, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6154,13 +6136,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.7951911,
-          54.6788794
+          9.82157862125087,
+          54.66920554603576
         ]
       },
       "properties": {
         "id": "poi-226",
-        "name": "Brarupholz 31, Scheggerott",
+        "name": "Hamm 2, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6168,18 +6150,38 @@
     },
     {
       "type": "Feature",
-      "id": "poi-227",
+      "id": "poi-227-polygon",
       "geometry": {
-        "type": "Point",
+        "type": "Polygon",
         "coordinates": [
-          9.790861,
-          54.67632
+          [
+            [
+              9.8239469,
+              54.6519985
+            ],
+            [
+              9.8223054,
+              54.6518434
+            ],
+            [
+              9.8221444,
+              54.6529854
+            ],
+            [
+              9.8258995,
+              54.6533144
+            ],
+            [
+              9.8239469,
+              54.6519985
+            ]
+          ]
         ]
       },
       "properties": {
         "id": "poi-227",
-        "name": "Brarupholz 36, Scheggerott",
-        "type": "Reetdachhaus",
+        "name": "Norderholz 1, Scheggerott",
+        "type": "Biogasanlage",
         "radius1": 50,
         "radius2": 200
       }
@@ -6190,13 +6192,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.7943914,
-          54.6760125
+          9.8249253,
+          54.6606113
         ]
       },
       "properties": {
         "id": "poi-228",
-        "name": "Brarupholz 35, Scheggerott",
+        "name": "Osterberg 1, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6208,13 +6210,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8088047,
-          54.6844106
+          9.8250816,
+          54.6606193
         ]
       },
       "properties": {
         "id": "poi-229",
-        "name": "Brarupholz 9, Scheggerott",
+        "name": "Osterberg 3, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6226,13 +6228,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8096018,
-          54.6855108
+          9.832643,
+          54.654814
         ]
       },
       "properties": {
         "id": "poi-230",
-        "name": "Brarupholz 12, Scheggerott",
+        "name": "Scheggerottstamm 1, Scheggerott",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6240,43 +6242,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-231",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.815629,
-          54.687816
-        ]
-      },
-      "properties": {
-        "id": "poi-231",
-        "name": "Brarupholz 15, Scheggerott",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-232",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.815276,
-          54.6879166
-        ]
-      },
-      "properties": {
-        "id": "poi-232",
-        "name": "Brarupholz 16, Scheggerott",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-233-polygon",
+      "id": "poi-231-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6309,7 +6275,7 @@
         ]
       },
       "properties": {
-        "id": "poi-233",
+        "id": "poi-231",
         "name": "Schmiedestraße 3, Scheggerott",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -6318,95 +6284,25 @@
     },
     {
       "type": "Feature",
-      "id": "poi-234-polygon",
+      "id": "poi-232",
       "geometry": {
-        "type": "Polygon",
+        "type": "Point",
         "coordinates": [
-          [
-            [
-              9.8139793,
-              54.684028
-            ],
-            [
-              9.8144356,
-              54.6844477
-            ],
-            [
-              9.81583,
-              54.6841914
-            ],
-            [
-              9.8156051,
-              54.6838459
-            ],
-            [
-              9.8161449,
-              54.6836268
-            ],
-            [
-              9.8157914,
-              54.6831661
-            ],
-            [
-              9.8157914,
-              54.6831661
-            ],
-            [
-              9.8139793,
-              54.684028
-            ]
-          ]
+          9.820816,
+          54.672302
         ]
       },
       "properties": {
-        "id": "poi-234",
-        "name": "Brarupholz 19, Scheggerott",
-        "type": "Landwirtschaft",
-        "radius1": 50,
-        "radius2": 200
+        "id": "poi-232",
+        "name": "Wiedüppel 2, Scheggerott",
+        "type": "Kindergarten",
+        "radius1": null,
+        "radius2": null
       }
     },
     {
       "type": "Feature",
-      "id": "poi-235-polygon",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              9.8239469,
-              54.6519985
-            ],
-            [
-              9.8223054,
-              54.6518434
-            ],
-            [
-              9.8221444,
-              54.6529854
-            ],
-            [
-              9.8258995,
-              54.6533144
-            ],
-            [
-              9.8239469,
-              54.6519985
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "id": "poi-235",
-        "name": "Norderholz 1, Scheggerott",
-        "type": "Biogasanlage",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-236-polygon",
+      "id": "poi-233-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6435,7 +6331,7 @@
         ]
       },
       "properties": {
-        "id": "poi-236",
+        "id": "poi-233",
         "name": "Ziegeleistraße 16, Norderbrarup",
         "type": "Pferdestall",
         "radius1": 50,
@@ -6444,25 +6340,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-237",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.805631,
-          54.6476459
-        ]
-      },
-      "properties": {
-        "id": "poi-237",
-        "name": "Dollrottholz 35, Süderbrarup",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-238-polygon",
+      "id": "poi-234-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6495,7 +6373,7 @@
         ]
       },
       "properties": {
-        "id": "poi-238",
+        "id": "poi-234",
         "name": "Güderott 2, Boren",
         "type": "Pferdestall",
         "radius1": 50,
@@ -6504,7 +6382,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-239-polygon",
+      "id": "poi-235-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6537,7 +6415,7 @@
         ]
       },
       "properties": {
-        "id": "poi-239",
+        "id": "poi-235",
         "name": "Westenstraße 61, Süderbrarup",
         "type": "Pferdestall",
         "radius1": 50,
@@ -6546,7 +6424,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-240-polygon",
+      "id": "poi-236-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6575,9 +6453,81 @@
         ]
       },
       "properties": {
-        "id": "poi-240",
+        "id": "poi-236",
         "name": "Zum Weim 28, Steinfeld",
         "type": "Pferdestall",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-237",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7002357,
+          54.6399285
+        ]
+      },
+      "properties": {
+        "id": "poi-237",
+        "name": "Billwattweg 3, Böel",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-238",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6794095,
+          54.6580346
+        ]
+      },
+      "properties": {
+        "id": "poi-238",
+        "name": "Bodderkuul 1, Böel",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-239",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6909276,
+          54.6565121
+        ]
+      },
+      "properties": {
+        "id": "poi-239",
+        "name": "Thiesholzer Weg 5, Böel",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-240",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6929906,
+          54.6511203
+        ]
+      },
+      "properties": {
+        "id": "poi-240",
+        "name": "Thiesholzer Weg 3, Böel",
+        "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
       }
@@ -6588,84 +6538,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.7002357,
-          54.6399285
-        ]
-      },
-      "properties": {
-        "id": "poi-241",
-        "name": "Billwattweg 3, Böel",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-242",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.6794095,
-          54.6580346
-        ]
-      },
-      "properties": {
-        "id": "poi-242",
-        "name": "Bodderkuul 1, Böel",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-243",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.6909276,
-          54.6565121
-        ]
-      },
-      "properties": {
-        "id": "poi-243",
-        "name": "Thiesholzer Weg 5, Böel",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-244",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.6929906,
-          54.6511203
-        ]
-      },
-      "properties": {
-        "id": "poi-244",
-        "name": "Thiesholzer Weg 3, Böel",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-245",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.6705185,
           54.6345841
         ]
       },
       "properties": {
-        "id": "poi-245",
+        "id": "poi-241",
         "name": "Böelwesterfeld 4, Böel",
         "type": "Reetdachhaus",
         "radius1": 50,
@@ -6674,7 +6552,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-246-polygon",
+      "id": "poi-242-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6703,7 +6581,7 @@
         ]
       },
       "properties": {
-        "id": "poi-246",
+        "id": "poi-242",
         "name": "Böelwesterfeld 9, Böel",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -6712,7 +6590,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-247",
+      "id": "poi-243",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -6721,7 +6599,7 @@
         ]
       },
       "properties": {
-        "id": "poi-247",
+        "id": "poi-243",
         "name": "Böelwesterfeld 23, Böel",
         "type": "Reetdachhaus",
         "radius1": 50,
@@ -6730,49 +6608,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-248-polygon",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              9.6823592,
-              54.6445944
-            ],
-            [
-              9.681737,
-              54.6451656
-            ],
-            [
-              9.6841939,
-              54.6457181
-            ],
-            [
-              9.6843977,
-              54.6454822
-            ],
-            [
-              9.6840866,
-              54.6449173
-            ],
-            [
-              9.6823592,
-              54.6445944
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "id": "poi-248",
-        "name": "Böelschubyhof 2, Böel",
-        "type": "Landwirtschaft",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-249-polygon",
+      "id": "poi-244-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6805,7 +6641,7 @@
         ]
       },
       "properties": {
-        "id": "poi-249",
+        "id": "poi-244",
         "name": "Neuböelschuby 6, Böel",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -6814,7 +6650,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-250-polygon",
+      "id": "poi-245-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6851,7 +6687,7 @@
         ]
       },
       "properties": {
-        "id": "poi-250",
+        "id": "poi-245",
         "name": "Neuböelschuby 8, Böel",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -6860,7 +6696,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-251-polygon",
+      "id": "poi-246-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6889,7 +6725,7 @@
         ]
       },
       "properties": {
-        "id": "poi-251",
+        "id": "poi-246",
         "name": "Böelwesterfeld 11, Böel",
         "type": "Landwirtschaft",
         "radius1": 50,
@@ -6898,7 +6734,7 @@
     },
     {
       "type": "Feature",
-      "id": "poi-252-polygon",
+      "id": "poi-247-polygon",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6931,9 +6767,99 @@
         ]
       },
       "properties": {
-        "id": "poi-252",
+        "id": "poi-247",
         "name": "Eslingholz 4, Böel",
         "type": "Landwirtschaft",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-248",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8378724,
+          54.6368062
+        ]
+      },
+      "properties": {
+        "id": "poi-248",
+        "name": "Oberland 5, Süderbrarup",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-249",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8361536,
+          54.6368909
+        ]
+      },
+      "properties": {
+        "id": "poi-249",
+        "name": "Oberland 2a, Süderbrarup",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-250",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.83087,
+          54.6315654
+        ]
+      },
+      "properties": {
+        "id": "poi-250",
+        "name": "Oberland 10, Süderbrarup",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-251",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8000976,
+          54.6321296
+        ]
+      },
+      "properties": {
+        "id": "poi-251",
+        "name": "Roy 3, Süderbrarup",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-252",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8207468,
+          54.6339482
+        ]
+      },
+      "properties": {
+        "id": "poi-252",
+        "name": "Am Wald 1, Süderbrarup",
+        "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
       }
@@ -6944,13 +6870,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8378724,
-          54.6368062
+          9.8122987,
+          54.6281648
         ]
       },
       "properties": {
         "id": "poi-253",
-        "name": "Oberland 5, Süderbrarup",
+        "name": "Uhlekuhl 4, Süderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6962,13 +6888,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8361536,
-          54.6368909
+          9.839708,
+          54.642104
         ]
       },
       "properties": {
         "id": "poi-254",
-        "name": "Oberland 2a, Süderbrarup",
+        "name": "Wattlück 10, Boren",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6980,13 +6906,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.83087,
-          54.6315654
+          9.812181,
+          54.6425197
         ]
       },
       "properties": {
         "id": "poi-255",
-        "name": "Oberland 10, Süderbrarup",
+        "name": "Bundesstraße 21, Süderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -6998,13 +6924,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8000976,
-          54.6321296
+          9.8064925,
+          54.6429243
         ]
       },
       "properties": {
         "id": "poi-256",
-        "name": "Roy 3, Süderbrarup",
+        "name": "Bundesstraße 15, Süderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -7016,13 +6942,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8207468,
-          54.6339482
+          9.8053382,
+          54.6427289
         ]
       },
       "properties": {
         "id": "poi-257",
-        "name": "Am Wald 1, Süderbrarup",
+        "name": "Bundesstraße 13, Süderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -7034,13 +6960,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8122987,
-          54.6281648
+          9.8041808,
+          54.6425964
         ]
       },
       "properties": {
         "id": "poi-258",
-        "name": "Uhlekuhl 4, Süderbrarup",
+        "name": "Bundesstraße 6, Süderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -7052,13 +6978,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.839708,
-          54.642104
+          9.8484995,
+          54.6395658
         ]
       },
       "properties": {
         "id": "poi-259",
-        "name": "Wattlück 10, Boren",
+        "name": "Ekenislund 4, Boren",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -7070,13 +6996,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.812181,
-          54.6425197
+          9.8479754,
+          54.6398007
         ]
       },
       "properties": {
         "id": "poi-260",
-        "name": "Bundesstraße 21, Süderbrarup",
+        "name": "Ekenislund 3, Boren",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -7088,13 +7014,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8064925,
-          54.6429243
+          9.8525744,
+          54.6380468
         ]
       },
       "properties": {
         "id": "poi-261",
-        "name": "Bundesstraße 15, Süderbrarup",
+        "name": "Ekenislund 2, Boren",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -7106,13 +7032,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8053382,
-          54.6427289
+          9.8464686,
+          54.6396467
         ]
       },
       "properties": {
         "id": "poi-262",
-        "name": "Bundesstraße 13, Süderbrarup",
+        "name": "Ekenisfeld 7, Boren",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -7124,13 +7050,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8041808,
-          54.6425964
+          9.8582209,
+          54.6032176
         ]
       },
       "properties": {
         "id": "poi-263",
-        "name": "Bundesstraße 6, Süderbrarup",
+        "name": "Boknis 6, Boren",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -7142,13 +7068,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8484995,
-          54.6395658
+          9.8348453,
+          54.6046943
         ]
       },
       "properties": {
         "id": "poi-264",
-        "name": "Ekenislund 4, Boren",
+        "name": "Ketelsby 3, Boren",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
@@ -7160,102 +7086,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8479754,
-          54.6398007
-        ]
-      },
-      "properties": {
-        "id": "poi-265",
-        "name": "Ekenislund 3, Boren",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-266",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.8525744,
-          54.6380468
-        ]
-      },
-      "properties": {
-        "id": "poi-266",
-        "name": "Ekenislund 2, Boren",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-267",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.8464686,
-          54.6396467
-        ]
-      },
-      "properties": {
-        "id": "poi-267",
-        "name": "Ekenisfeld 7, Boren",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-268",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.8582209,
-          54.6032176
-        ]
-      },
-      "properties": {
-        "id": "poi-268",
-        "name": "Boknis 6, Boren",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-269",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.8348453,
-          54.6046943
-        ]
-      },
-      "properties": {
-        "id": "poi-269",
-        "name": "Ketelsby 3, Boren",
-        "type": "Reetdachhaus",
-        "radius1": 50,
-        "radius2": 200
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-270",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.835026,
           54.6056386
         ]
       },
       "properties": {
-        "id": "poi-270",
+        "id": "poi-265",
         "name": "Ketelsby 9, Boren",
         "type": "Reetdachhaus",
         "radius1": 50,
