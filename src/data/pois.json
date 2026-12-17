@@ -4168,8 +4168,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.683119599068679,
-          54.645160272033785
+          9.683702,
+          54.645247
         ]
       },
       "properties": {
@@ -5050,6 +5050,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-181-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.81516185371321,
+          54.68376822722851
+        ]
+      },
+      "properties": {
+        "id": "poi-181",
+        "name": "Brarupholz 19, Scheggerott",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-181-polygon",
       "geometry": {
         "type": "Polygon",
@@ -5266,8 +5284,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.79108601059296,
-          54.69016136916114
+          9.791329,
+          54.689409
         ]
       },
       "properties": {
@@ -5410,8 +5428,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.745423382594703,
-          54.679501569834606
+          9.745552,
+          54.679843
         ]
       },
       "properties": {
@@ -5586,6 +5604,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-209-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.715245612212625,
+          54.648603018096374
+        ]
+      },
+      "properties": {
+        "id": "poi-209",
+        "name": "Am Wendteich 17, Böel",
+        "type": "Landwirtchaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-209-polygon",
       "geometry": {
         "type": "Polygon",
@@ -5648,6 +5684,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-210-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.76484051134304,
+          54.688131266503305
+        ]
+      },
+      "properties": {
+        "id": "poi-210",
+        "name": "Toft 11, Rügge",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-210-polygon",
       "geometry": {
         "type": "Polygon",
@@ -5686,6 +5740,24 @@
         "type": "Landwirtschaft",
         "radius1": 50,
         "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-211-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.774788669014086,
+          54.686098670844935
+        ]
+      },
+      "properties": {
+        "id": "poi-211",
+        "name": "Fischerstieg 2, Rügge",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
       }
     },
     {
@@ -5796,6 +5868,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-214-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.773059497849344,
+          54.68789656794542
+        ]
+      },
+      "properties": {
+        "id": "poi-214",
+        "name": "Toft 8, Rügge",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-214-polygon",
       "geometry": {
         "type": "Polygon",
@@ -5846,6 +5936,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-215-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.771263652597902,
+          54.685447609753524
+        ]
+      },
+      "properties": {
+        "id": "poi-215",
+        "name": "Rüggesgaard 2, Rügge",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-215-polygon",
       "geometry": {
         "type": "Polygon",
@@ -5888,6 +5996,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-216-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.753716033653445,
+          54.68038690700667
+        ]
+      },
+      "properties": {
+        "id": "poi-216",
+        "name": "Fraulundhof 1-4, Rügge",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-216-polygon",
       "geometry": {
         "type": "Polygon",
@@ -5926,6 +6052,24 @@
         "type": "Landwirtschaft",
         "radius1": 50,
         "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-217-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.74644957896936,
+          54.67964702913641
+        ]
+      },
+      "properties": {
+        "id": "poi-217",
+        "name": "Fraulund 5, Rügge",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
       }
     },
     {
@@ -6150,6 +6294,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-227-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.822994295094311,
+          54.65264314326814
+        ]
+      },
+      "properties": {
+        "id": "poi-227",
+        "name": "Norderholz 1, Scheggerott",
+        "type": "Biogasanlage",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-227-polygon",
       "geometry": {
         "type": "Polygon",
@@ -6242,6 +6404,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-231-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.815674163427314,
+          54.663299427622675
+        ]
+      },
+      "properties": {
+        "id": "poi-231",
+        "name": "Schmiedestraße 3, Scheggerott",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-231-polygon",
       "geometry": {
         "type": "Polygon",
@@ -6302,6 +6482,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-233-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.770245522921172,
+          54.65319918721802
+        ]
+      },
+      "properties": {
+        "id": "poi-233",
+        "name": "Ziegeleistraße 16, Norderbrarup",
+        "type": "Pferdestall",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-233-polygon",
       "geometry": {
         "type": "Polygon",
@@ -6336,6 +6534,24 @@
         "type": "Pferdestall",
         "radius1": 50,
         "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-234-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.793617485945814,
+          54.62220188519471
+        ]
+      },
+      "properties": {
+        "id": "poi-234",
+        "name": "Güderott 2, Boren",
+        "type": "Pferdestall",
+        "radius1": null,
+        "radius2": null
       }
     },
     {
@@ -6382,6 +6598,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-235-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.756613742449503,
+          54.63414883381057
+        ]
+      },
+      "properties": {
+        "id": "poi-235",
+        "name": "Westenstraße 61, Süderbrarup",
+        "type": "Pferdestall",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-235-polygon",
       "geometry": {
         "type": "Polygon",
@@ -6420,6 +6654,24 @@
         "type": "Pferdestall",
         "radius1": 50,
         "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-236-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.73254927469426,
+          54.60024204326196
+        ]
+      },
+      "properties": {
+        "id": "poi-236",
+        "name": "Zum Weim 28, Steinfeld",
+        "type": "Pferdestall",
+        "radius1": null,
+        "radius2": null
       }
     },
     {
@@ -6552,6 +6804,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-242-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.682616845721466,
+          54.63639429887164
+        ]
+      },
+      "properties": {
+        "id": "poi-242",
+        "name": "Böelwesterfeld 9, Böel",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-242-polygon",
       "geometry": {
         "type": "Polygon",
@@ -6608,6 +6878,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-244-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.680720360323484,
+          54.65184003430707
+        ]
+      },
+      "properties": {
+        "id": "poi-244",
+        "name": "Neuböelschuby 6, Böel",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-244-polygon",
       "geometry": {
         "type": "Polygon",
@@ -6646,6 +6934,24 @@
         "type": "Landwirtschaft",
         "radius1": 50,
         "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-245-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.679871251648771,
+          54.65380564720923
+        ]
+      },
+      "properties": {
+        "id": "poi-245",
+        "name": "Neuböelschuby 8, Böel",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
       }
     },
     {
@@ -6696,6 +7002,24 @@
     },
     {
       "type": "Feature",
+      "id": "poi-246-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.678359021966218,
+          54.63391165950071
+        ]
+      },
+      "properties": {
+        "id": "poi-246",
+        "name": "Böelwesterfeld 11, Böel",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
       "id": "poi-246-polygon",
       "geometry": {
         "type": "Polygon",
@@ -6730,6 +7054,24 @@
         "type": "Landwirtschaft",
         "radius1": 50,
         "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-247-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.66350995913224,
+          54.65583812276344
+        ]
+      },
+      "properties": {
+        "id": "poi-247",
+        "name": "Eslingholz 4, Böel",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
       }
     },
     {
@@ -7093,6 +7435,306 @@
       "properties": {
         "id": "poi-265",
         "name": "Ketelsby 9, Boren",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-266-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.73375009141386,
+          54.63460350011584
+        ]
+      },
+      "properties": {
+        "id": "poi-266",
+        "name": "Brebelhof 1, Süderbrarup",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-266-polygon",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.7327585,
+              54.6347164
+            ],
+            [
+              9.7335979,
+              54.6349893
+            ],
+            [
+              9.7336324,
+              54.6354285
+            ],
+            [
+              9.7345868,
+              54.6354418
+            ],
+            [
+              9.7348053,
+              54.6341174
+            ],
+            [
+              9.7332529,
+              54.6341041
+            ],
+            [
+              9.7332529,
+              54.6341041
+            ],
+            [
+              9.7327585,
+              54.6347164
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "poi-266",
+        "name": "Brebelhof 1, Süderbrarup",
+        "type": "Landwirtschaft",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-267-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.707720490857765,
+          54.603642655608695
+        ]
+      },
+      "properties": {
+        "id": "poi-267",
+        "name": "Schwienholt 2, Loit",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-267-polygon",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.7068831,
+              54.6039332
+            ],
+            [
+              9.7077951,
+              54.6032558
+            ],
+            [
+              9.7089967,
+              54.6038338
+            ],
+            [
+              9.7083101,
+              54.604362
+            ],
+            [
+              9.7068831,
+              54.6039332
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "poi-267",
+        "name": "Schwienholt 2, Loit",
+        "type": "Landwirtschaft",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-268-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.704244731071032,
+          54.60809743912799
+        ]
+      },
+      "properties": {
+        "id": "poi-268",
+        "name": "Loithof, Loit",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-268-polygon",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.705245,
+              54.6083375
+            ],
+            [
+              9.7061386,
+              54.6083425
+            ],
+            [
+              9.706637,
+              54.6074667
+            ],
+            [
+              9.7050646,
+              54.6074816
+            ],
+            [
+              9.705245,
+              54.6083375
+            ],
+            [
+              9.7027533,
+              54.6073024
+            ],
+            [
+              9.704403,
+              54.6073522
+            ],
+            [
+              9.7045576,
+              54.6066057
+            ],
+            [
+              9.7029767,
+              54.6065709
+            ],
+            [
+              9.7027533,
+              54.6073024
+            ],
+            [
+              9.705245,
+              54.6083375
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "poi-268",
+        "name": "Loithof, Loit",
+        "type": "Landwirtschaft",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-269-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.719916833825382,
+          54.615374920621036
+        ]
+      },
+      "properties": {
+        "id": "poi-269",
+        "name": "Osterholz 1, Loit",
+        "type": "Landwirtschaft",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-269-polygon",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.7190146,
+              54.6174775
+            ],
+            [
+              9.7207344,
+              54.6174349
+            ],
+            [
+              9.7200288,
+              54.6159625
+            ],
+            [
+              9.7192939,
+              54.6160731
+            ],
+            [
+              9.7192939,
+              54.6160731
+            ],
+            [
+              9.7190146,
+              54.6174775
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "poi-269",
+        "name": "Osterholz 1, Loit",
+        "type": "Landwirtschaft",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-270",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.69691,
+          54.628983
+        ]
+      },
+      "properties": {
+        "id": "poi-270",
+        "name": "Auweg 2, Süderbrarup",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-271",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.705671,
+          54.630978
+        ]
+      },
+      "properties": {
+        "id": "poi-271",
+        "name": "Brebelholz 5, Süderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
