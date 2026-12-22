@@ -5615,7 +5615,7 @@
       "properties": {
         "id": "poi-209",
         "name": "Am Wendteich 17, Böel",
-        "type": "Landwirtchaft",
+        "type": "Landwirtschaft",
         "radius1": null,
         "radius2": null
       }
@@ -5677,7 +5677,7 @@
       "properties": {
         "id": "poi-209",
         "name": "Am Wendteich 17, Böel",
-        "type": "Landwirtchaft",
+        "type": "Landwirtschaft",
         "radius1": 50,
         "radius2": 200
       }
@@ -7735,6 +7735,60 @@
       "properties": {
         "id": "poi-271",
         "name": "Brebelholz 5, Süderbrarup",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-272",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7781358,
+          54.6267047
+        ]
+      },
+      "properties": {
+        "id": "poi-272",
+        "name": "Holm 38, Süderbrarup",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-273",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7733368,
+          54.6238226
+        ]
+      },
+      "properties": {
+        "id": "poi-273",
+        "name": "Holm 52, Süderbrarup",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-274",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.770369,
+          54.630513
+        ]
+      },
+      "properties": {
+        "id": "poi-274",
+        "name": "Lornsenstraße 4, Süderbrarup",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
