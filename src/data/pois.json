@@ -1480,50 +1480,12 @@
     },
     {
       "type": "Feature",
-      "id": "poi-62-marker",
+      "id": "poi-62",
       "geometry": {
         "type": "Point",
         "coordinates": [
           9.667148,
           54.676051
-        ]
-      },
-      "properties": {
-        "id": "poi-62",
-        "name": "Kiesperdiek 3, Mohrkirch",
-        "type": "Reetdachhaus",
-        "radius1": null,
-        "radius2": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "poi-62-polygon",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              9.6725578,
-              54.6761491
-            ],
-            [
-              9.673,
-              54.6761554
-            ],
-            [
-              9.6729838,
-              54.6764453
-            ],
-            [
-              9.672556,
-              54.6764308
-            ],
-            [
-              9.6725578,
-              54.6761491
-            ]
-          ]
         ]
       },
       "properties": {
@@ -7782,8 +7744,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.770369,
-          54.630513
+          9.770338,
+          54.635025
         ]
       },
       "properties": {
