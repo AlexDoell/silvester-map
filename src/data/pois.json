@@ -1480,12 +1480,50 @@
     },
     {
       "type": "Feature",
-      "id": "poi-62",
+      "id": "poi-62-marker",
       "geometry": {
         "type": "Point",
         "coordinates": [
           9.667148,
           54.676051
+        ]
+      },
+      "properties": {
+        "id": "poi-62",
+        "name": "Kiesperdiek 3, Mohrkirch",
+        "type": "Reetdachhaus",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-62-polygon",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.6725578,
+              54.6761491
+            ],
+            [
+              9.673,
+              54.6761554
+            ],
+            [
+              9.6729838,
+              54.6764453
+            ],
+            [
+              9.672556,
+              54.6764308
+            ],
+            [
+              9.6725578,
+              54.6761491
+            ]
+          ]
         ]
       },
       "properties": {
@@ -7751,6 +7789,136 @@
       "properties": {
         "id": "poi-274",
         "name": "Lornsenstraße 4, Süderbrarup",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-275",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.775852575238009,
+          54.62589927325927
+        ]
+      },
+      "properties": {
+        "id": "poi-275",
+        "name": "Holm 44, Süderbrarup",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-276-marker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.74731223689179,
+          54.64141947456736
+        ]
+      },
+      "properties": {
+        "id": "poi-276",
+        "name": "Groß Brebel 6, Süderbrarup",
+        "type": "Pferdestall",
+        "radius1": null,
+        "radius2": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-276-polygon",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.746684,
+              54.6412619
+            ],
+            [
+              9.7471352,
+              54.6412602
+            ],
+            [
+              9.7471992,
+              54.6410968
+            ],
+            [
+              9.7475485,
+              54.6410665
+            ],
+            [
+              9.7474932,
+              54.6413006
+            ],
+            [
+              9.7473884,
+              54.641587
+            ],
+            [
+              9.7470392,
+              54.6415533
+            ],
+            [
+              9.7468645,
+              54.641491
+            ],
+            [
+              9.7466025,
+              54.6414556
+            ],
+            [
+              9.746684,
+              54.6412619
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "poi-276",
+        "name": "Groß Brebel 6, Süderbrarup",
+        "type": "Pferdestall",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-277",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.738852990662112,
+          54.640570823190984
+        ]
+      },
+      "properties": {
+        "id": "poi-277",
+        "name": "Ruruper Straße 14, Norderbrarup",
+        "type": "Reetdachhaus",
+        "radius1": 50,
+        "radius2": 200
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "poi-278",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.728851869597472,
+          54.608501973154304
+        ]
+      },
+      "properties": {
+        "id": "poi-278",
+        "name": "Bruerstraße, Steinfeld",
         "type": "Reetdachhaus",
         "radius1": 50,
         "radius2": 200
